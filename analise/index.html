@@ -4400,9 +4400,6 @@
       }));
 
       $("topMeta").textContent = `${occupations.length} occupations · ${rows.length} official score rows`;
-      const defaultFederalRows = scoreRows.filter((r) =>
-        r.jurisdicao === "FEDERAL" && r.visto === "189" && r.metrica === "pontos_minimos"
-      );
       const filtersActive = selectedStates.size !== filterStates.length || vistos.length || years.length || selectedRound || hierarchy || skill || chartDateFilter || ($("fBusca").value || "").trim();
       const matchingInvitationRows = raw.filter((r) =>
         selectedStates.has(r.jurisdicao) && ["eois_convidados", "convites_emitidos"].includes(r.metrica) &&
@@ -4412,7 +4409,9 @@
         (!years.length || years.includes(calendarYear(r.data_round))) &&
         anzscoMatches(r, hierarchy) && skillMatches(r, skill)
       );
-      const federalMinimums = filtersActive ? (rows.length ? rows : matchingInvitationRows) : defaultFederalRows;
+      // All is a real scope, not an implicit Federal/189 selection. Headline
+      // date, occupations and invitation total must describe the same event.
+      const federalMinimums = rows.length ? rows : matchingInvitationRows;
       const latestFederalDate = federalMinimums
         .map((r) => r.data_round)
         .filter(Boolean)
@@ -4451,13 +4450,13 @@
         ? latestInvitationValue.toLocaleString("en-AU") : "Not published";
       $("gInvitationScope").textContent = latestInvitationVisas.size
         ? `subclass ${[...latestInvitationVisas].join(" / ")}`
-        : filtersActive ? "matching published total" : "subclass 189";
+        : "matching published total";
       const federalInvitationContext = latestJurisdictions.size === 1 && latestJurisdictions.has("FEDERAL");
       const stateInvitationContext = latestJurisdictions.size > 0 && !latestJurisdictions.has("FEDERAL");
-      $("gInvitationLabel").textContent = federalInvitationContext || !filtersActive
+      $("gInvitationLabel").textContent = federalInvitationContext
         ? "Federal visa invitations"
         : stateInvitationContext ? "State nomination invitations" : "Invitation events";
-      $("gInvitationInfo").textContent = federalInvitationContext || !filtersActive
+      $("gInvitationInfo").textContent = federalInvitationContext
         ? "Total EOIs officially invited by Home Affairs in the matching federal round. The total covers the visa subclass and must not be attributed to individual occupations."
         : stateInvitationContext
           ? "Invitations issued by the selected state or territory to apply for state nomination. These are not visa grants and are not directly comparable with federal SkillSelect visa invitations."
@@ -4470,7 +4469,11 @@
         .map((r) => r.ocupacao_canonica || r.ocupacao).filter(Boolean)).size;
       const contextOccupationCount = new Set(federalMinimums
         .map((r) => r.ocupacao_canonica || r.ocupacao).filter(Boolean)).size;
-      const previousFederalDate = federalRoundDates.at(-2);
+      const previousFederalDate = federalRoundDates.filter((date) =>
+        date < latestFederalDate && federalMinimums.some((r) =>
+          r.data_round === date && latestJurisdictions.has(r.jurisdicao)
+        )
+      ).at(-1);
       const previousInvitationDate = [...new Set(raw.filter((r) =>
         latestJurisdictions.has(r.jurisdicao) && r.data_round < latestFederalDate &&
         /^\d{4}-\d{2}(?:-\d{2})?$/.test(r.data_round || "") &&
@@ -4494,9 +4497,10 @@
           : `${Math.abs(invitationDelta).toLocaleString("en-AU")} ${invitationDelta > 0 ? "more" : "fewer"} than the previous comparable round (${previousInvitationValue.toLocaleString("en-AU")})`;
       $("gInvitationDelta").className = `s ${invitationDelta > 0 ? "delta-positive" : invitationDelta < 0 ? "delta-negative" : ""}`;
       const previousOccupationCount = new Set(federalMinimums.filter((r) =>
-        r.data_round === previousFederalDate && num(r.valor) != null
+        r.data_round === previousFederalDate && latestJurisdictions.has(r.jurisdicao) && num(r.valor) != null
       ).map((r) => r.ocupacao_canonica || r.ocupacao).filter(Boolean)).size;
-      $("gRoundLabel").textContent = filtersActive ? "Latest matching round" : "Latest federal round";
+      $("gRoundLabel").textContent = federalInvitationContext ? "Latest federal round" : "Latest matching round";
+      $("gRoundLabel").parentElement.querySelector(".info-trigger").setAttribute("aria-label", `About the ${federalInvitationContext ? "latest federal round" : "latest matching round"}`);
       $("gOccupationResults").innerHTML = `<span class="positive">${latestOccupationCount.toLocaleString("en-AU")}</span> <span class="denominator">/ ${(filtersActive ? contextOccupationCount : totalListedOccupations).toLocaleString("en-AU")}</span>`;
       const occupationDelta = previousFederalDate ? latestOccupationCount - previousOccupationCount : null;
       $("gOccupationDelta").textContent = occupationDelta == null
