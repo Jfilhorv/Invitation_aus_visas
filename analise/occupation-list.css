@@ -1,0 +1,16 @@
+/* Common occupation-list presentation, extracted from the Home model.
+   Page-specific column widths and metrics remain with their own page. */
+.occ-table{width:100%;border-collapse:collapse;font-size:12px}
+.occ-table thead th{position:sticky;top:0;z-index:1;background:color-mix(in srgb,var(--bt-text) 2.5%,var(--bt-paper));text-align:left;font-size:var(--bt-fs-table-head);font-weight:var(--bt-fw-semibold);text-transform:uppercase;letter-spacing:.3px;color:var(--bt-text-secondary);padding:6px 8px;border-bottom:1px solid var(--bt-divider);white-space:nowrap}
+.occ-table tbody td{padding:3.6px 8px;border-bottom:1px solid var(--bt-divider);vertical-align:middle;color:var(--bt-text)}
+.occ-table tbody tr{cursor:pointer}
+.occ-table tbody tr:nth-child(even) td{background:var(--bt-zebra-odd)}
+:where(:root:not([data-theme="dark"])) .occ-table thead th,:where(:root:not([data-theme="dark"])) .occ-table tbody td{background:var(--bt-paper)}
+.occ-table tbody tr:hover td{background:color-mix(in srgb,#00a691 14%,var(--bt-paper))}
+.occ-table tbody tr.active td{background:var(--bt-selected-tint)}
+.occ-table tbody tr.active:hover td{background:color-mix(in srgb,#00a691 20%,var(--bt-paper))}
+.occ-table td.code{font-family:var(--bt-font-mono-finance);font-variant-numeric:tabular-nums;font-weight:var(--bt-fw-medium);font-size:12px;white-space:nowrap}
+.occ-table td.name{font-weight:var(--bt-fw-semibold);font-size:.8125rem;letter-spacing:-.004em;line-height:1.4}
+.occ-table td.name .bt-hint{font-size:10.5px;line-height:1.3;font-weight:400;color:var(--bt-text-secondary)}
+.occ-table td.num{font-variant-numeric:tabular-nums;font-weight:var(--bt-fw-semibold);font-family:var(--bt-font-mono);font-size:12px;white-space:nowrap}
+.occ-table tbody tr:focus-visible{outline:2px solid #00a691;outline-offset:-2px}

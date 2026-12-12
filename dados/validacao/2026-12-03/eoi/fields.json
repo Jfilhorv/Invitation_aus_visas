@@ -1,0 +1,136 @@
+{
+  "qLayout": {
+    "qInfo": {
+      "qId": "9e94b4f7-9fb6-4913-b0d3-33322cc8bfd2",
+      "qType": "FieldList"
+    },
+    "qMeta": {
+      "privileges": [
+        "read",
+        "update",
+        "delete",
+        "exportdata"
+      ]
+    },
+    "qSelectionInfo": {},
+    "qFieldList": {
+      "qItems": [
+        {
+          "qName": "Regional Study",
+          "qCardinal": 3,
+          "qTags": []
+        },
+        {
+          "qName": "Comm Language Qual",
+          "qCardinal": 3,
+          "qTags": []
+        },
+        {
+          "qName": "Specialist Education",
+          "qCardinal": 3,
+          "qTags": []
+        },
+        {
+          "qName": "Occupation",
+          "qCardinal": 495,
+          "qTags": [
+            "$ascii",
+            "$text"
+          ]
+        },
+        {
+          "qName": "Occupation Group",
+          "qCardinal": 206,
+          "qTags": [
+            "$ascii",
+            "$text"
+          ]
+        },
+        {
+          "qName": "Professional Year",
+          "qCardinal": 3,
+          "qTags": []
+        },
+        {
+          "qName": "EOI Status",
+          "qCardinal": 5,
+          "qTags": [
+            "$ascii",
+            "$text"
+          ]
+        },
+        {
+          "qName": "Month Submitted",
+          "qCardinal": 83,
+          "qTags": [
+            "$numeric",
+            "$integer",
+            "$timestamp",
+            "$date"
+          ]
+        },
+        {
+          "qName": "Visa Type",
+          "qCardinal": 9,
+          "qTags": [
+            "$ascii",
+            "$text",
+            "$key"
+          ]
+        },
+        {
+          "qName": "Score",
+          "qCardinal": 32,
+          "qTags": []
+        },
+        {
+          "qName": "Nominated State",
+          "qCardinal": 11,
+          "qTags": [
+            "$ascii",
+            "$text"
+          ]
+        },
+        {
+          "qName": "Nominated State Type",
+          "qCardinal": 2,
+          "qTags": [
+            "$ascii",
+            "$text"
+          ]
+        },
+        {
+          "qName": "PartnerSkills Score",
+          "qCardinal": 4,
+          "qTags": [
+            "$numeric",
+            "$integer"
+          ]
+        },
+        {
+          "qName": "English Test Score",
+          "qCardinal": 5,
+          "qTags": []
+        },
+        {
+          "qName": "Australian Study Flag",
+          "qCardinal": 3,
+          "qTags": [
+            "$ascii",
+            "$text"
+          ]
+        },
+        {
+          "qName": "As At Month",
+          "qCardinal": 24,
+          "qTags": [
+            "$numeric",
+            "$integer",
+            "$timestamp",
+            "$date"
+          ]
+        }
+      ]
+    }
+  }
+}

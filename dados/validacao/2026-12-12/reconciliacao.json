@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "checked": "2026-12-12",
+  "WA": {
+    "round": "2026-12-01",
+    "score_rows": 134,
+    "occupations": 95,
+    "streams": {
+      "WASMOL1": 29,
+      "WASMOL2": 35,
+      "WASMOL3": 38,
+      "graduate_he": 22,
+      "graduate_vet": 10
+    },
+    "nomination_invitations": {
+      "190": 2070,
+      "491": 400
+    }
+  },
+  "ACT": {
+    "round": "2026-11-30",
+    "matrix_cells": 420,
+    "nomination_invitations": 255
+  },
+  "SA": {
+    "period": "2026-12",
+    "publication_date": "2026-12-07",
+    "groups": 16,
+    "190": 635,
+    "491": 102
+  },
+  "TAS": "excluded",
+  "EOI": "unchanged; direct live refresh unavailable (403)"
+}

@@ -1,0 +1,2 @@
+# Archived evidence must retain its exact bytes for SHA-256 validation.
+dados/** -text

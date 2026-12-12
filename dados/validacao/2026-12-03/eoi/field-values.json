@@ -1,0 +1,2652 @@
+{
+  "As At Month": [
+    {
+      "text": "12/2024",
+      "element": 23
+    },
+    {
+      "text": "01/2025",
+      "element": 22
+    },
+    {
+      "text": "02/2025",
+      "element": 21
+    },
+    {
+      "text": "03/2025",
+      "element": 20
+    },
+    {
+      "text": "04/2025",
+      "element": 19
+    },
+    {
+      "text": "05/2025",
+      "element": 18
+    },
+    {
+      "text": "06/2025",
+      "element": 17
+    },
+    {
+      "text": "07/2025",
+      "element": 16
+    },
+    {
+      "text": "08/2025",
+      "element": 15
+    },
+    {
+      "text": "09/2025",
+      "element": 14
+    },
+    {
+      "text": "10/2025",
+      "element": 13
+    },
+    {
+      "text": "11/2025",
+      "element": 12
+    },
+    {
+      "text": "12/2025",
+      "element": 11
+    },
+    {
+      "text": "01/2026",
+      "element": 10
+    },
+    {
+      "text": "02/2026",
+      "element": 9
+    },
+    {
+      "text": "03/2026",
+      "element": 8
+    },
+    {
+      "text": "04/2026",
+      "element": 7
+    },
+    {
+      "text": "05/2026",
+      "element": 6
+    },
+    {
+      "text": "06/2026",
+      "element": 5
+    },
+    {
+      "text": "07/2026",
+      "element": 4
+    },
+    {
+      "text": "08/2026",
+      "element": 3
+    },
+    {
+      "text": "09/2026",
+      "element": 2
+    },
+    {
+      "text": "10/2026",
+      "element": 1
+    },
+    {
+      "text": "11/2026",
+      "element": 0
+    }
+  ],
+  "Month Submitted": [
+    {
+      "text": "31/08/2017",
+      "element": 0
+    },
+    {
+      "text": "31/08/2018",
+      "element": 1
+    },
+    {
+      "text": "31/07/2019",
+      "element": 2
+    },
+    {
+      "text": "30/09/2019",
+      "element": 3
+    },
+    {
+      "text": "30/11/2019",
+      "element": 4
+    },
+    {
+      "text": "31/12/2019",
+      "element": 6
+    },
+    {
+      "text": "31/05/2020",
+      "element": 9
+    },
+    {
+      "text": "31/08/2020",
+      "element": 12
+    },
+    {
+      "text": "30/09/2020",
+      "element": 15
+    },
+    {
+      "text": "31/10/2020",
+      "element": 17
+    },
+    {
+      "text": "30/11/2020",
+      "element": 19
+    },
+    {
+      "text": "31/12/2020",
+      "element": 22
+    },
+    {
+      "text": "31/01/2021",
+      "element": 23
+    },
+    {
+      "text": "28/02/2021",
+      "element": 24
+    },
+    {
+      "text": "31/03/2021",
+      "element": 18
+    },
+    {
+      "text": "30/04/2021",
+      "element": 20
+    },
+    {
+      "text": "31/05/2021",
+      "element": 16
+    },
+    {
+      "text": "30/06/2021",
+      "element": 33
+    },
+    {
+      "text": "31/07/2021",
+      "element": 13
+    },
+    {
+      "text": "31/08/2021",
+      "element": 14
+    },
+    {
+      "text": "30/09/2021",
+      "element": 39
+    },
+    {
+      "text": "31/10/2021",
+      "element": 5
+    },
+    {
+      "text": "30/11/2021",
+      "element": 38
+    },
+    {
+      "text": "31/12/2021",
+      "element": 30
+    },
+    {
+      "text": "31/01/2022",
+      "element": 7
+    },
+    {
+      "text": "28/02/2022",
+      "element": 32
+    },
+    {
+      "text": "31/03/2022",
+      "element": 8
+    },
+    {
+      "text": "30/04/2022",
+      "element": 10
+    },
+    {
+      "text": "31/05/2022",
+      "element": 43
+    },
+    {
+      "text": "30/06/2022",
+      "element": 11
+    },
+    {
+      "text": "31/07/2022",
+      "element": 44
+    },
+    {
+      "text": "31/08/2022",
+      "element": 27
+    },
+    {
+      "text": "30/09/2022",
+      "element": 36
+    },
+    {
+      "text": "31/10/2022",
+      "element": 28
+    },
+    {
+      "text": "30/11/2022",
+      "element": 31
+    },
+    {
+      "text": "31/12/2022",
+      "element": 21
+    },
+    {
+      "text": "31/01/2023",
+      "element": 25
+    },
+    {
+      "text": "28/02/2023",
+      "element": 26
+    },
+    {
+      "text": "31/03/2023",
+      "element": 29
+    },
+    {
+      "text": "30/04/2023",
+      "element": 34
+    },
+    {
+      "text": "31/05/2023",
+      "element": 35
+    },
+    {
+      "text": "30/06/2023",
+      "element": 37
+    },
+    {
+      "text": "31/07/2023",
+      "element": 40
+    },
+    {
+      "text": "31/08/2023",
+      "element": 41
+    },
+    {
+      "text": "30/09/2023",
+      "element": 42
+    },
+    {
+      "text": "31/10/2023",
+      "element": 45
+    },
+    {
+      "text": "30/11/2023",
+      "element": 46
+    },
+    {
+      "text": "31/12/2023",
+      "element": 47
+    },
+    {
+      "text": "31/01/2024",
+      "element": 48
+    },
+    {
+      "text": "29/02/2024",
+      "element": 49
+    },
+    {
+      "text": "31/03/2024",
+      "element": 50
+    },
+    {
+      "text": "30/04/2024",
+      "element": 51
+    },
+    {
+      "text": "31/05/2024",
+      "element": 52
+    },
+    {
+      "text": "30/06/2024",
+      "element": 53
+    },
+    {
+      "text": "31/07/2024",
+      "element": 54
+    },
+    {
+      "text": "31/08/2024",
+      "element": 55
+    },
+    {
+      "text": "30/09/2024",
+      "element": 56
+    },
+    {
+      "text": "31/10/2024",
+      "element": 57
+    },
+    {
+      "text": "30/11/2024",
+      "element": 58
+    },
+    {
+      "text": "31/12/2024",
+      "element": 59
+    },
+    {
+      "text": "31/01/2025",
+      "element": 60
+    },
+    {
+      "text": "28/02/2025",
+      "element": 61
+    },
+    {
+      "text": "31/03/2025",
+      "element": 62
+    },
+    {
+      "text": "30/04/2025",
+      "element": 63
+    },
+    {
+      "text": "31/05/2025",
+      "element": 64
+    },
+    {
+      "text": "30/06/2025",
+      "element": 65
+    },
+    {
+      "text": "31/07/2025",
+      "element": 66
+    },
+    {
+      "text": "31/08/2025",
+      "element": 67
+    },
+    {
+      "text": "30/09/2025",
+      "element": 68
+    },
+    {
+      "text": "31/10/2025",
+      "element": 69
+    },
+    {
+      "text": "30/11/2025",
+      "element": 70
+    },
+    {
+      "text": "31/12/2025",
+      "element": 71
+    },
+    {
+      "text": "31/01/2026",
+      "element": 72
+    },
+    {
+      "text": "28/02/2026",
+      "element": 73
+    },
+    {
+      "text": "31/03/2026",
+      "element": 74
+    },
+    {
+      "text": "30/04/2026",
+      "element": 75
+    },
+    {
+      "text": "31/05/2026",
+      "element": 76
+    },
+    {
+      "text": "30/06/2026",
+      "element": 77
+    },
+    {
+      "text": "31/07/2026",
+      "element": 78
+    },
+    {
+      "text": "31/08/2026",
+      "element": 79
+    },
+    {
+      "text": "30/09/2026",
+      "element": 80
+    },
+    {
+      "text": "31/10/2026",
+      "element": 81
+    },
+    {
+      "text": "30/11/2026",
+      "element": 82
+    }
+  ],
+  "Visa Type": [
+    {
+      "text": "132SBH Significant Business History",
+      "element": 6
+    },
+    {
+      "text": "188BI Business Innovation",
+      "element": 1
+    },
+    {
+      "text": "188EV Entrepreneur",
+      "element": 8
+    },
+    {
+      "text": "188INV Investor",
+      "element": 7
+    },
+    {
+      "text": "188SIG Significant Investor",
+      "element": 2
+    },
+    {
+      "text": "189PTS Points-Tested Stream",
+      "element": 3
+    },
+    {
+      "text": "190SAS Skilled Australian Sponsored",
+      "element": 0
+    },
+    {
+      "text": "491FSR Family Sponsored - Regional",
+      "element": 5
+    },
+    {
+      "text": "491SNR State or Territory Nominated - Regional",
+      "element": 4
+    }
+  ],
+  "EOI Status": [
+    {
+      "text": "CLOSED",
+      "element": 1
+    },
+    {
+      "text": "HOLD",
+      "element": 4
+    },
+    {
+      "text": "INVITED",
+      "element": 3
+    },
+    {
+      "text": "LODGED",
+      "element": 0
+    },
+    {
+      "text": "SUBMITTED",
+      "element": 2
+    }
+  ],
+  "Nominated State": [
+    {
+      "text": "ACT",
+      "element": 6
+    },
+    {
+      "text": "ANY",
+      "element": 4
+    },
+    {
+      "text": "AUSTRADE",
+      "element": 10
+    },
+    {
+      "text": "N/A",
+      "element": 3
+    },
+    {
+      "text": "NSW",
+      "element": 1
+    },
+    {
+      "text": "NT",
+      "element": 9
+    },
+    {
+      "text": "QLD",
+      "element": 7
+    },
+    {
+      "text": "SA",
+      "element": 2
+    },
+    {
+      "text": "TAS",
+      "element": 8
+    },
+    {
+      "text": "VIC",
+      "element": 0
+    },
+    {
+      "text": "WA",
+      "element": 5
+    }
+  ],
+  "Occupation": [
+    {
+      "text": "121111 Aquaculture Farmer",
+      "element": 368
+    },
+    {
+      "text": "121211 Cotton Grower",
+      "element": 457
+    },
+    {
+      "text": "121212 Flower Grower",
+      "element": 390
+    },
+    {
+      "text": "121213 Fruit or Nut Grower",
+      "element": 291
+    },
+    {
+      "text": "121214 Grain, Oilseed or Pasture Grower",
+      "element": 262
+    },
+    {
+      "text": "121215 Grape Grower",
+      "element": 393
+    },
+    {
+      "text": "121216 Mixed Crop Farmer",
+      "element": 96
+    },
+    {
+      "text": "121217 Sugar Cane Grower",
+      "element": 460
+    },
+    {
+      "text": "121221 Vegetable Grower",
+      "element": 289
+    },
+    {
+      "text": "121299 Crop Farmers nec",
+      "element": 383
+    },
+    {
+      "text": "121311 Apiarist",
+      "element": 405
+    },
+    {
+      "text": "121312 Beef Cattle Farmer",
+      "element": 452
+    },
+    {
+      "text": "121313 Dairy Cattle Farmer",
+      "element": 307
+    },
+    {
+      "text": "121316 Horse Breeder",
+      "element": 453
+    },
+    {
+      "text": "121317 Mixed Livestock Farmer",
+      "element": 429
+    },
+    {
+      "text": "121318 Pig Farmer",
+      "element": 477
+    },
+    {
+      "text": "121321 Poultry Farmer",
+      "element": 251
+    },
+    {
+      "text": "121322 Sheep Farmer",
+      "element": 465
+    },
+    {
+      "text": "121399 Livestock Farmers nec",
+      "element": 458
+    },
+    {
+      "text": "121411 Mixed Crop and Livestock Farmer",
+      "element": 266
+    },
+    {
+      "text": "131112 Sales and Marketing Manager",
+      "element": 161
+    },
+    {
+      "text": "131113 Advertising Manager",
+      "element": 303
+    },
+    {
+      "text": "131114 Public Relations Manager",
+      "element": 394
+    },
+    {
+      "text": "132111 Corporate Services Manager",
+      "element": 328
+    },
+    {
+      "text": "132211 Finance Manager",
+      "element": 50
+    },
+    {
+      "text": "132311 Human Resource Manager",
+      "element": 22
+    },
+    {
+      "text": "132411 Policy and Planning Manager",
+      "element": 115
+    },
+    {
+      "text": "132511 Research and Development Manager",
+      "element": 152
+    },
+    {
+      "text": "133111 Construction Project Manager",
+      "element": 70
+    },
+    {
+      "text": "133112 Project Builder",
+      "element": 76
+    },
+    {
+      "text": "133211 Engineering Manager",
+      "element": 40
+    },
+    {
+      "text": "133411 Manufacturer",
+      "element": 313
+    },
+    {
+      "text": "133511 Production Manager (Forestry)",
+      "element": 431
+    },
+    {
+      "text": "133512 Production Manager (Manufacturing)",
+      "element": 136
+    },
+    {
+      "text": "133513 Production Manager (Mining)",
+      "element": 340
+    },
+    {
+      "text": "133611 Supply and Distribution Manager",
+      "element": 113
+    },
+    {
+      "text": "133612 Procurement Manager",
+      "element": 208
+    },
+    {
+      "text": "134111 Child Care Centre Manager",
+      "element": 30
+    },
+    {
+      "text": "134211 Medical Administrator",
+      "element": 245
+    },
+    {
+      "text": "134212 Nursing Clinical Director",
+      "element": 412
+    },
+    {
+      "text": "134213 Primary Health Organisation Manager",
+      "element": 330
+    },
+    {
+      "text": "134214 Welfare Centre Manager",
+      "element": 370
+    },
+    {
+      "text": "134299 Health and Welfare Services Managers nec",
+      "element": 171
+    },
+    {
+      "text": "134311 School Principal",
+      "element": 332
+    },
+    {
+      "text": "134412 Regional Education Manager",
+      "element": 443
+    },
+    {
+      "text": "134499 Education Managers nec",
+      "element": 351
+    },
+    {
+      "text": "135112 ICT Project Manager",
+      "element": 92
+    },
+    {
+      "text": "135199 ICT Managers nec",
+      "element": 123
+    },
+    {
+      "text": "139911 Arts Administrator or Manager",
+      "element": 112
+    },
+    {
+      "text": "139912 Environmental Manager",
+      "element": 230
+    },
+    {
+      "text": "139913 Laboratory Manager",
+      "element": 329
+    },
+    {
+      "text": "139914 Quality Assurance Manager",
+      "element": 47
+    },
+    {
+      "text": "139915 Sports Administrator",
+      "element": 336
+    },
+    {
+      "text": "139999 Specialist Managers nec",
+      "element": 287
+    },
+    {
+      "text": "141111 Cafe or Restaurant Manager",
+      "element": 38
+    },
+    {
+      "text": "141211 Caravan Park and Camping Ground Manager",
+      "element": 448
+    },
+    {
+      "text": "141311 Hotel or Motel Manager",
+      "element": 81
+    },
+    {
+      "text": "141999 Accommodation and Hospitality Managers nec",
+      "element": 138
+    },
+    {
+      "text": "142115 Post Office Manager",
+      "element": 401
+    },
+    {
+      "text": "149111 Amusement Centre Manager",
+      "element": 454
+    },
+    {
+      "text": "149112 Fitness Centre Manager",
+      "element": 327
+    },
+    {
+      "text": "149113 Sports Centre Manager",
+      "element": 425
+    },
+    {
+      "text": "149212 Customer Service Manager",
+      "element": 249
+    },
+    {
+      "text": "149311 Conference and Event Organiser",
+      "element": 188
+    },
+    {
+      "text": "149413 Transport Company Manager",
+      "element": 133
+    },
+    {
+      "text": "149913 Facilities Manager",
+      "element": 74
+    },
+    {
+      "text": "149914 Financial Institution Branch Manager",
+      "element": 82
+    },
+    {
+      "text": "211112 Dancer or Choreographer",
+      "element": 353
+    },
+    {
+      "text": "211212 Music Director",
+      "element": 374
+    },
+    {
+      "text": "211213 Musician (Instrumental)",
+      "element": 343
+    },
+    {
+      "text": "211299 Music Professionals nec",
+      "element": 379
+    },
+    {
+      "text": "211311 Photographer",
+      "element": 205
+    },
+    {
+      "text": "212111 Artistic Director",
+      "element": 464
+    },
+    {
+      "text": "212212 Book or Script Editor",
+      "element": 361
+    },
+    {
+      "text": "212312 Director (Film, Television, Radio or Stage)",
+      "element": 293
+    },
+    {
+      "text": "212314 Film and Video Editor",
+      "element": 294
+    },
+    {
+      "text": "212315 Program Director (Television or Radio)",
+      "element": 461
+    },
+    {
+      "text": "212316 Stage Manager",
+      "element": 334
+    },
+    {
+      "text": "212317 Technical Director",
+      "element": 356
+    },
+    {
+      "text": "212318 Video Producer",
+      "element": 226
+    },
+    {
+      "text": "212411 Copywriter",
+      "element": 190
+    },
+    {
+      "text": "212412 Newspaper or Periodical Editor",
+      "element": 362
+    },
+    {
+      "text": "212413 Print Journalist",
+      "element": 275
+    },
+    {
+      "text": "212415 Technical Writer",
+      "element": 256
+    },
+    {
+      "text": "212416 Television Journalist",
+      "element": 222
+    },
+    {
+      "text": "212499 Journalists and Other Writers nec",
+      "element": 95
+    },
+    {
+      "text": "221111 Accountant (General)",
+      "element": 5
+    },
+    {
+      "text": "221112 Management Accountant",
+      "element": 24
+    },
+    {
+      "text": "221113 Taxation Accountant",
+      "element": 55
+    },
+    {
+      "text": "221211 Company Secretary",
+      "element": 232
+    },
+    {
+      "text": "221213 External Auditor",
+      "element": 17
+    },
+    {
+      "text": "221214 Internal Auditor",
+      "element": 53
+    },
+    {
+      "text": "222111 Commodities Trader",
+      "element": 348
+    },
+    {
+      "text": "222112 Finance Broker",
+      "element": 120
+    },
+    {
+      "text": "222113 Insurance Broker",
+      "element": 301
+    },
+    {
+      "text": "222199 Financial Brokers nec",
+      "element": 296
+    },
+    {
+      "text": "222211 Financial Market Dealer",
+      "element": 273
+    },
+    {
+      "text": "222213 Stockbroking Dealer",
+      "element": 234
+    },
+    {
+      "text": "222299 Financial Dealers nec",
+      "element": 192
+    },
+    {
+      "text": "222311 Financial Investment Adviser",
+      "element": 187
+    },
+    {
+      "text": "222312 Financial Investment Manager",
+      "element": 297
+    },
+    {
+      "text": "223111 Human Resource Adviser",
+      "element": 103
+    },
+    {
+      "text": "223112 Recruitment Consultant",
+      "element": 84
+    },
+    {
+      "text": "223113 Workplace Relations Adviser",
+      "element": 342
+    },
+    {
+      "text": "223211 ICT Trainer",
+      "element": 252
+    },
+    {
+      "text": "224111 Actuary",
+      "element": 33
+    },
+    {
+      "text": "224112 Mathematician",
+      "element": 150
+    },
+    {
+      "text": "224113 Statistician",
+      "element": 127
+    },
+    {
+      "text": "224212 Gallery or Museum Curator",
+      "element": 433
+    },
+    {
+      "text": "224213 Health Information Manager",
+      "element": 267
+    },
+    {
+      "text": "224214 Records Manager",
+      "element": 238
+    },
+    {
+      "text": "224311 Economist",
+      "element": 100
+    },
+    {
+      "text": "224412 Policy Analyst",
+      "element": 225
+    },
+    {
+      "text": "224511 Land Economist",
+      "element": 239
+    },
+    {
+      "text": "224512 Valuer",
+      "element": 204
+    },
+    {
+      "text": "224611 Librarian",
+      "element": 269
+    },
+    {
+      "text": "224711 Management Consultant",
+      "element": 31
+    },
+    {
+      "text": "224712 Organisation and Methods Analyst",
+      "element": 43
+    },
+    {
+      "text": "224912 Liaison Officer",
+      "element": 85
+    },
+    {
+      "text": "224914 Patents Examiner",
+      "element": 246
+    },
+    {
+      "text": "224999 Information and Organisation Professionals nec",
+      "element": 110
+    },
+    {
+      "text": "225111 Advertising Specialist",
+      "element": 139
+    },
+    {
+      "text": "225112 Market Research Analyst",
+      "element": 151
+    },
+    {
+      "text": "225113 Marketing Specialist",
+      "element": 58
+    },
+    {
+      "text": "225211 ICT Account Manager",
+      "element": 60
+    },
+    {
+      "text": "225212 ICT Business Development Manager",
+      "element": 78
+    },
+    {
+      "text": "225213 ICT Sales Representative",
+      "element": 304
+    },
+    {
+      "text": "225311 Public Relations Professional",
+      "element": 134
+    },
+    {
+      "text": "225499 Technical Sales Representatives nec",
+      "element": 180
+    },
+    {
+      "text": "231111 Aeroplane Pilot",
+      "element": 235
+    },
+    {
+      "text": "231113 Flying Instructor",
+      "element": 298
+    },
+    {
+      "text": "231114 Helicopter Pilot",
+      "element": 491
+    },
+    {
+      "text": "231213 Ship's Master",
+      "element": 207
+    },
+    {
+      "text": "232111 Architect",
+      "element": 26
+    },
+    {
+      "text": "232112 Landscape Architect",
+      "element": 156
+    },
+    {
+      "text": "232212 Surveyor",
+      "element": 154
+    },
+    {
+      "text": "232213 Cartographer",
+      "element": 137
+    },
+    {
+      "text": "232214 Other Spatial Scientist",
+      "element": 68
+    },
+    {
+      "text": "232311 Fashion Designer",
+      "element": 264
+    },
+    {
+      "text": "232312 Industrial Designer",
+      "element": 105
+    },
+    {
+      "text": "232313 Jewellery Designer",
+      "element": 363
+    },
+    {
+      "text": "232411 Graphic Designer",
+      "element": 14
+    },
+    {
+      "text": "232412 Illustrator",
+      "element": 122
+    },
+    {
+      "text": "232413 Multimedia Designer",
+      "element": 255
+    },
+    {
+      "text": "232414 Web Designer",
+      "element": 189
+    },
+    {
+      "text": "232511 Interior Designer",
+      "element": 69
+    },
+    {
+      "text": "232611 Urban and Regional Planner",
+      "element": 65
+    },
+    {
+      "text": "233111 Chemical Engineer",
+      "element": 39
+    },
+    {
+      "text": "233112 Materials Engineer",
+      "element": 176
+    },
+    {
+      "text": "233211 Civil Engineer",
+      "element": 48
+    },
+    {
+      "text": "233212 Geotechnical Engineer",
+      "element": 73
+    },
+    {
+      "text": "233213 Quantity Surveyor",
+      "element": 111
+    },
+    {
+      "text": "233214 Structural Engineer",
+      "element": 64
+    },
+    {
+      "text": "233215 Transport Engineer",
+      "element": 231
+    },
+    {
+      "text": "233311 Electrical Engineer",
+      "element": 41
+    },
+    {
+      "text": "233411 Electronics Engineer",
+      "element": 12
+    },
+    {
+      "text": "233511 Industrial Engineer",
+      "element": 109
+    },
+    {
+      "text": "233512 Mechanical Engineer",
+      "element": 9
+    },
+    {
+      "text": "233513 Production or Plant Engineer",
+      "element": 108
+    },
+    {
+      "text": "233611 Mining Engineer (excluding Petroleum)",
+      "element": 61
+    },
+    {
+      "text": "233612 Petroleum Engineer",
+      "element": 169
+    },
+    {
+      "text": "233911 Aeronautical Engineer",
+      "element": 141
+    },
+    {
+      "text": "233912 Agricultural Engineer",
+      "element": 174
+    },
+    {
+      "text": "233913 Biomedical Engineer",
+      "element": 42
+    },
+    {
+      "text": "233914 Engineering Technologist",
+      "element": 35
+    },
+    {
+      "text": "233915 Environmental Engineer",
+      "element": 93
+    },
+    {
+      "text": "233916 Naval Architect",
+      "element": 261
+    },
+    {
+      "text": "233999 Engineering Professionals nec",
+      "element": 23
+    },
+    {
+      "text": "234111 Agricultural Consultant",
+      "element": 28
+    },
+    {
+      "text": "234112 Agricultural Scientist",
+      "element": 98
+    },
+    {
+      "text": "234113 Forester",
+      "element": 72
+    },
+    {
+      "text": "234211 Chemist",
+      "element": 66
+    },
+    {
+      "text": "234212 Food Technologist",
+      "element": 162
+    },
+    {
+      "text": "234213 Wine Maker",
+      "element": 354
+    },
+    {
+      "text": "234311 Conservation Officer",
+      "element": 410
+    },
+    {
+      "text": "234312 Environmental Consultant",
+      "element": 148
+    },
+    {
+      "text": "234313 Environmental Research Scientist",
+      "element": 71
+    },
+    {
+      "text": "234399 Environmental Scientists nec",
+      "element": 194
+    },
+    {
+      "text": "234411 Geologist",
+      "element": 6
+    },
+    {
+      "text": "234412 Geophysicist",
+      "element": 142
+    },
+    {
+      "text": "234413 Hydrogeologist",
+      "element": 220
+    },
+    {
+      "text": "234511 Life Scientist (General)",
+      "element": 49
+    },
+    {
+      "text": "234513 Biochemist",
+      "element": 181
+    },
+    {
+      "text": "234514 Biotechnologist",
+      "element": 102
+    },
+    {
+      "text": "234515 Botanist",
+      "element": 357
+    },
+    {
+      "text": "234516 Marine Biologist",
+      "element": 140
+    },
+    {
+      "text": "234517 Microbiologist",
+      "element": 253
+    },
+    {
+      "text": "234518 Zoologist",
+      "element": 314
+    },
+    {
+      "text": "234599 Life Scientists nec",
+      "element": 44
+    },
+    {
+      "text": "234611 Medical Laboratory Scientist",
+      "element": 233
+    },
+    {
+      "text": "234711 Veterinarian",
+      "element": 165
+    },
+    {
+      "text": "234911 Conservator",
+      "element": 213
+    },
+    {
+      "text": "234912 Metallurgist",
+      "element": 63
+    },
+    {
+      "text": "234913 Meteorologist",
+      "element": 324
+    },
+    {
+      "text": "234914 Physicist",
+      "element": 168
+    },
+    {
+      "text": "234915 Exercise Physiologist",
+      "element": 258
+    },
+    {
+      "text": "234999 Natural and Physical Science Professionals nec",
+      "element": 265
+    },
+    {
+      "text": "241111 Early Childhood (Pre-primary School) Teacher",
+      "element": 2
+    },
+    {
+      "text": "241213 Primary School Teacher",
+      "element": 132
+    },
+    {
+      "text": "241311 Middle School Teacher",
+      "element": 260
+    },
+    {
+      "text": "241411 Secondary School Teacher",
+      "element": 29
+    },
+    {
+      "text": "241511 Special Needs Teacher",
+      "element": 185
+    },
+    {
+      "text": "241512 Teacher of the Hearing Impaired",
+      "element": 386
+    },
+    {
+      "text": "241513 Teacher of the Sight Impaired",
+      "element": 488
+    },
+    {
+      "text": "241599 Special Education Teachers nec",
+      "element": 346
+    },
+    {
+      "text": "242111 University Lecturer",
+      "element": 37
+    },
+    {
+      "text": "242211 Vocational Education Teacher",
+      "element": 263
+    },
+    {
+      "text": "249111 Education Adviser",
+      "element": 221
+    },
+    {
+      "text": "249211 Art Teacher (Private Tuition)",
+      "element": 449
+    },
+    {
+      "text": "249212 Dance Teacher (Private Tuition)",
+      "element": 388
+    },
+    {
+      "text": "249214 Music Teacher (Private Tuition)",
+      "element": 173
+    },
+    {
+      "text": "249299 Private Tutors and Teachers nec",
+      "element": 172
+    },
+    {
+      "text": "249311 Teacher of English to Speakers of Other Languages",
+      "element": 94
+    },
+    {
+      "text": "251111 Dietitian",
+      "element": 223
+    },
+    {
+      "text": "251112 Nutritionist",
+      "element": 271
+    },
+    {
+      "text": "251211 Medical Diagnostic Radiographer",
+      "element": 135
+    },
+    {
+      "text": "251212 Medical Radiation Therapist",
+      "element": 322
+    },
+    {
+      "text": "251213 Nuclear Medicine Technologist",
+      "element": 467
+    },
+    {
+      "text": "251214 Sonographer",
+      "element": 282
+    },
+    {
+      "text": "251311 Environmental Health Officer",
+      "element": 160
+    },
+    {
+      "text": "251312 Occupational Health and Safety Adviser",
+      "element": 155
+    },
+    {
+      "text": "251411 Optometrist",
+      "element": 364
+    },
+    {
+      "text": "251412 Orthoptist",
+      "element": 434
+    },
+    {
+      "text": "251511 Hospital Pharmacist",
+      "element": 229
+    },
+    {
+      "text": "251512 Industrial Pharmacist",
+      "element": 237
+    },
+    {
+      "text": "251513 Retail Pharmacist",
+      "element": 27
+    },
+    {
+      "text": "251911 Health Promotion Officer",
+      "element": 179
+    },
+    {
+      "text": "251912 Orthotist or Prosthetist",
+      "element": 202
+    },
+    {
+      "text": "251999 Health Diagnostic and Promotion Professionals nec",
+      "element": 341
+    },
+    {
+      "text": "252111 Chiropractor",
+      "element": 90
+    },
+    {
+      "text": "252112 Osteopath",
+      "element": 212
+    },
+    {
+      "text": "252211 Acupuncturist",
+      "element": 438
+    },
+    {
+      "text": "252213 Naturopath",
+      "element": 402
+    },
+    {
+      "text": "252214 Traditional Chinese Medicine Practitioner",
+      "element": 371
+    },
+    {
+      "text": "252299 Complementary Health Therapists nec",
+      "element": 257
+    },
+    {
+      "text": "252311 Dental Specialist",
+      "element": 320
+    },
+    {
+      "text": "252312 Dentist",
+      "element": 281
+    },
+    {
+      "text": "252411 Occupational Therapist",
+      "element": 177
+    },
+    {
+      "text": "252511 Physiotherapist",
+      "element": 227
+    },
+    {
+      "text": "252611 Podiatrist",
+      "element": 333
+    },
+    {
+      "text": "252711 Audiologist",
+      "element": 308
+    },
+    {
+      "text": "252712 Speech Pathologist",
+      "element": 157
+    },
+    {
+      "text": "253111 General Practitioner",
+      "element": 106
+    },
+    {
+      "text": "253112 Resident Medical Officer",
+      "element": 21
+    },
+    {
+      "text": "253211 Anaesthetist",
+      "element": 302
+    },
+    {
+      "text": "253311 Specialist Physician (General Medicine)",
+      "element": 347
+    },
+    {
+      "text": "253312 Cardiologist",
+      "element": 397
+    },
+    {
+      "text": "253313 Clinical Haematologist",
+      "element": 445
+    },
+    {
+      "text": "253314 Medical Oncologist",
+      "element": 486
+    },
+    {
+      "text": "253315 Endocrinologist",
+      "element": 487
+    },
+    {
+      "text": "253316 Gastroenterologist",
+      "element": 441
+    },
+    {
+      "text": "253317 Intensive Care Specialist",
+      "element": 270
+    },
+    {
+      "text": "253318 Neurologist",
+      "element": 479
+    },
+    {
+      "text": "253321 Paediatrician",
+      "element": 321
+    },
+    {
+      "text": "253322 Renal Medicine Specialist",
+      "element": 485
+    },
+    {
+      "text": "253324 Thoracic Medicine Specialist",
+      "element": 407
+    },
+    {
+      "text": "253399 Specialist Physicians nec",
+      "element": 413
+    },
+    {
+      "text": "253411 Psychiatrist",
+      "element": 377
+    },
+    {
+      "text": "253511 Surgeon (General)",
+      "element": 384
+    },
+    {
+      "text": "253512 Cardiothoracic Surgeon",
+      "element": 396
+    },
+    {
+      "text": "253513 Neurosurgeon",
+      "element": 474
+    },
+    {
+      "text": "253514 Orthopaedic Surgeon",
+      "element": 428
+    },
+    {
+      "text": "253515 Otorhinolaryngologist",
+      "element": 423
+    },
+    {
+      "text": "253516 Paediatric Surgeon",
+      "element": 490
+    },
+    {
+      "text": "253517 Plastic and Reconstructive Surgeon",
+      "element": 436
+    },
+    {
+      "text": "253518 Urologist",
+      "element": 468
+    },
+    {
+      "text": "253521 Vascular Surgeon",
+      "element": 463
+    },
+    {
+      "text": "253911 Dermatologist",
+      "element": 480
+    },
+    {
+      "text": "253912 Emergency Medicine Specialist",
+      "element": 147
+    },
+    {
+      "text": "253913 Obstetrician and Gynaecologist",
+      "element": 382
+    },
+    {
+      "text": "253914 Ophthalmologist",
+      "element": 469
+    },
+    {
+      "text": "253915 Pathologist",
+      "element": 459
+    },
+    {
+      "text": "253917 Diagnostic and Interventional Radiologist",
+      "element": 399
+    },
+    {
+      "text": "253918 Radiation Oncologist",
+      "element": 489
+    },
+    {
+      "text": "253999 Medical Practitioners nec",
+      "element": 201
+    },
+    {
+      "text": "254111 Midwife",
+      "element": 365
+    },
+    {
+      "text": "254211 Nurse Educator",
+      "element": 88
+    },
+    {
+      "text": "254212 Nurse Researcher",
+      "element": 444
+    },
+    {
+      "text": "254311 Nurse Manager",
+      "element": 369
+    },
+    {
+      "text": "254411 Nurse Practitioner",
+      "element": 358
+    },
+    {
+      "text": "254412 Registered Nurse (Aged Care)",
+      "element": 114
+    },
+    {
+      "text": "254413 Registered Nurse (Child and Family Health)",
+      "element": 309
+    },
+    {
+      "text": "254414 Registered Nurse (Community Health)",
+      "element": 299
+    },
+    {
+      "text": "254415 Registered Nurse (Critical Care and Emergency)",
+      "element": 99
+    },
+    {
+      "text": "254416 Registered Nurse (Developmental Disability)",
+      "element": 432
+    },
+    {
+      "text": "254417 Registered Nurse (Disability and Rehabilitation)",
+      "element": 62
+    },
+    {
+      "text": "254418 Registered Nurse (Medical)",
+      "element": 10
+    },
+    {
+      "text": "254421 Registered Nurse (Medical Practice)",
+      "element": 337
+    },
+    {
+      "text": "254422 Registered Nurse (Mental Health)",
+      "element": 45
+    },
+    {
+      "text": "254423 Registered Nurse (Perioperative)",
+      "element": 51
+    },
+    {
+      "text": "254424 Registered Nurse (Surgical)",
+      "element": 279
+    },
+    {
+      "text": "254425 Registered Nurse (Paediatrics)",
+      "element": 191
+    },
+    {
+      "text": "254499 Registered Nurses nec",
+      "element": 54
+    },
+    {
+      "text": "261111 ICT Business Analyst",
+      "element": 3
+    },
+    {
+      "text": "261112 Systems Analyst",
+      "element": 13
+    },
+    {
+      "text": "261211 Multimedia Specialist",
+      "element": 128
+    },
+    {
+      "text": "261212 Web Developer",
+      "element": 124
+    },
+    {
+      "text": "261311 Analyst Programmer",
+      "element": 57
+    },
+    {
+      "text": "261312 Developer Programmer",
+      "element": 0
+    },
+    {
+      "text": "261313 Software Engineer",
+      "element": 4
+    },
+    {
+      "text": "261314 Software Tester",
+      "element": 20
+    },
+    {
+      "text": "261399 Software and Applications Programmers nec",
+      "element": 18
+    },
+    {
+      "text": "262111 Database Administrator",
+      "element": 186
+    },
+    {
+      "text": "262112 ICT Security Specialist",
+      "element": 7
+    },
+    {
+      "text": "262113 Systems Administrator",
+      "element": 59
+    },
+    {
+      "text": "263111 Computer Network and Systems Engineer",
+      "element": 16
+    },
+    {
+      "text": "263112 Network Administrator",
+      "element": 125
+    },
+    {
+      "text": "263113 Network Analyst",
+      "element": 117
+    },
+    {
+      "text": "263211 ICT Quality Assurance Engineer",
+      "element": 196
+    },
+    {
+      "text": "263212 ICT Support Engineer",
+      "element": 67
+    },
+    {
+      "text": "263213 ICT Systems Test Engineer",
+      "element": 315
+    },
+    {
+      "text": "263299 ICT Support and Test Engineers nec",
+      "element": 211
+    },
+    {
+      "text": "263311 Telecommunications Engineer",
+      "element": 91
+    },
+    {
+      "text": "263312 Telecommunications Network Engineer",
+      "element": 87
+    },
+    {
+      "text": "271111 Barrister",
+      "element": 406
+    },
+    {
+      "text": "271214 Intellectual Property Lawyer",
+      "element": 323
+    },
+    {
+      "text": "271299 Judicial and Other Legal Professionals nec",
+      "element": 224
+    },
+    {
+      "text": "271311 Solicitor",
+      "element": 77
+    },
+    {
+      "text": "272111 Careers Counsellor",
+      "element": 243
+    },
+    {
+      "text": "272112 Drug and Alcohol Counsellor",
+      "element": 409
+    },
+    {
+      "text": "272113 Family and Marriage Counsellor",
+      "element": 318
+    },
+    {
+      "text": "272114 Rehabilitation Counsellor",
+      "element": 244
+    },
+    {
+      "text": "272115 Student Counsellor",
+      "element": 317
+    },
+    {
+      "text": "272199 Counsellors nec",
+      "element": 284
+    },
+    {
+      "text": "272311 Clinical Psychologist",
+      "element": 359
+    },
+    {
+      "text": "272312 Educational Psychologist",
+      "element": 378
+    },
+    {
+      "text": "272313 Organisational Psychologist",
+      "element": 450
+    },
+    {
+      "text": "272314 Psychotherapist",
+      "element": 268
+    },
+    {
+      "text": "272399 Psychologists nec",
+      "element": 311
+    },
+    {
+      "text": "272412 Interpreter",
+      "element": 130
+    },
+    {
+      "text": "272413 Translator",
+      "element": 216
+    },
+    {
+      "text": "272499 Social Professionals nec",
+      "element": 217
+    },
+    {
+      "text": "272511 Social Worker",
+      "element": 80
+    },
+    {
+      "text": "272611 Community Arts Worker",
+      "element": 451
+    },
+    {
+      "text": "272612 Recreation Officer",
+      "element": 210
+    },
+    {
+      "text": "272613 Welfare Worker",
+      "element": 104
+    },
+    {
+      "text": "311111 Agricultural Technician",
+      "element": 242
+    },
+    {
+      "text": "311211 Anaesthetic Technician",
+      "element": 319
+    },
+    {
+      "text": "311212 Cardiac Technician",
+      "element": 367
+    },
+    {
+      "text": "311213 Medical Laboratory Technician",
+      "element": 247
+    },
+    {
+      "text": "311214 Operating Theatre Technician",
+      "element": 285
+    },
+    {
+      "text": "311215 Pharmacy Technician",
+      "element": 19
+    },
+    {
+      "text": "311216 Pathology Collector",
+      "element": 325
+    },
+    {
+      "text": "311299 Medical Technicians nec",
+      "element": 339
+    },
+    {
+      "text": "311312 Meat Inspector",
+      "element": 331
+    },
+    {
+      "text": "311399 Primary Products Inspectors nec",
+      "element": 248
+    },
+    {
+      "text": "311411 Chemistry Technician",
+      "element": 129
+    },
+    {
+      "text": "311412 Earth Science Technician",
+      "element": 197
+    },
+    {
+      "text": "311413 Life Science Technician",
+      "element": 121
+    },
+    {
+      "text": "311499 Science Technicians nec",
+      "element": 366
+    },
+    {
+      "text": "312111 Architectural Draftsperson",
+      "element": 83
+    },
+    {
+      "text": "312113 Building Inspector",
+      "element": 349
+    },
+    {
+      "text": "312114 Construction Estimator",
+      "element": 236
+    },
+    {
+      "text": "312116 Surveying or Spatial Science Technician",
+      "element": 338
+    },
+    {
+      "text": "312199 Architectural, Building and Surveying Technicians nec",
+      "element": 118
+    },
+    {
+      "text": "312211 Civil Engineering Draftsperson",
+      "element": 46
+    },
+    {
+      "text": "312212 Civil Engineering Technician",
+      "element": 146
+    },
+    {
+      "text": "312311 Electrical Engineering Draftsperson",
+      "element": 25
+    },
+    {
+      "text": "312312 Electrical Engineering Technician",
+      "element": 119
+    },
+    {
+      "text": "312511 Mechanical Engineering Draftsperson",
+      "element": 199
+    },
+    {
+      "text": "312512 Mechanical Engineering Technician",
+      "element": 32
+    },
+    {
+      "text": "312611 Safety Inspector",
+      "element": 206
+    },
+    {
+      "text": "312911 Maintenance Planner",
+      "element": 214
+    },
+    {
+      "text": "312912 Metallurgical or Materials Technician",
+      "element": 164
+    },
+    {
+      "text": "312913 Mine Deputy",
+      "element": 385
+    },
+    {
+      "text": "312999 Building and Engineering Technicians nec",
+      "element": 272
+    },
+    {
+      "text": "313111 Hardware Technician",
+      "element": 153
+    },
+    {
+      "text": "313112 ICT Customer Support Officer",
+      "element": 149
+    },
+    {
+      "text": "313113 Web Administrator",
+      "element": 283
+    },
+    {
+      "text": "313199 ICT Support Technicians nec",
+      "element": 193
+    },
+    {
+      "text": "313211 Radiocommunications Technician",
+      "element": 312
+    },
+    {
+      "text": "313212 Telecommunications Field Engineer",
+      "element": 126
+    },
+    {
+      "text": "313213 Telecommunications Network Planner",
+      "element": 89
+    },
+    {
+      "text": "313214 Telecommunications Technical Officer or Technologist",
+      "element": 292
+    },
+    {
+      "text": "321111 Automotive Electrician",
+      "element": 305
+    },
+    {
+      "text": "321211 Motor Mechanic (General)",
+      "element": 36
+    },
+    {
+      "text": "321212 Diesel Motor Mechanic",
+      "element": 166
+    },
+    {
+      "text": "321213 Motorcycle Mechanic",
+      "element": 442
+    },
+    {
+      "text": "321214 Small Engine Mechanic",
+      "element": 437
+    },
+    {
+      "text": "322113 Farrier",
+      "element": 447
+    },
+    {
+      "text": "322211 Sheetmetal Trades Worker",
+      "element": 170
+    },
+    {
+      "text": "322311 Metal Fabricator",
+      "element": 158
+    },
+    {
+      "text": "322312 Pressure Welder",
+      "element": 492
+    },
+    {
+      "text": "322313 Welder (First Class)",
+      "element": 178
+    },
+    {
+      "text": "323111 Aircraft Maintenance Engineer (Avionics)",
+      "element": 209
+    },
+    {
+      "text": "323112 Aircraft Maintenance Engineer (Mechanical)",
+      "element": 203
+    },
+    {
+      "text": "323113 Aircraft Maintenance Engineer (Structures)",
+      "element": 446
+    },
+    {
+      "text": "323211 Fitter (General)",
+      "element": 215
+    },
+    {
+      "text": "323212 Fitter and Turner",
+      "element": 167
+    },
+    {
+      "text": "323213 Fitter-Welder",
+      "element": 352
+    },
+    {
+      "text": "323214 Metal Machinist (First Class)",
+      "element": 278
+    },
+    {
+      "text": "323313 Locksmith",
+      "element": 56
+    },
+    {
+      "text": "323412 Toolmaker",
+      "element": 404
+    },
+    {
+      "text": "324111 Panelbeater",
+      "element": 350
+    },
+    {
+      "text": "324311 Vehicle Painter",
+      "element": 387
+    },
+    {
+      "text": "331111 Bricklayer",
+      "element": 240
+    },
+    {
+      "text": "331112 Stonemason",
+      "element": 462
+    },
+    {
+      "text": "331211 Carpenter and Joiner",
+      "element": 286
+    },
+    {
+      "text": "331212 Carpenter",
+      "element": 79
+    },
+    {
+      "text": "331213 Joiner",
+      "element": 335
+    },
+    {
+      "text": "332111 Floor Finisher",
+      "element": 421
+    },
+    {
+      "text": "332211 Painting Trades Worker",
+      "element": 116
+    },
+    {
+      "text": "333111 Glazier",
+      "element": 34
+    },
+    {
+      "text": "333211 Fibrous Plasterer",
+      "element": 414
+    },
+    {
+      "text": "333212 Solid Plasterer",
+      "element": 345
+    },
+    {
+      "text": "333311 Roof Tiler",
+      "element": 395
+    },
+    {
+      "text": "333411 Wall and Floor Tiler",
+      "element": 295
+    },
+    {
+      "text": "334111 Plumber (General)",
+      "element": 219
+    },
+    {
+      "text": "334112 Airconditioning and Mechanical Services Plumber",
+      "element": 392
+    },
+    {
+      "text": "334113 Drainer",
+      "element": 419
+    },
+    {
+      "text": "334114 Gasfitter",
+      "element": 426
+    },
+    {
+      "text": "334115 Roof Plumber",
+      "element": 456
+    },
+    {
+      "text": "341111 Electrician (General)",
+      "element": 159
+    },
+    {
+      "text": "341112 Electrician (Special Class)",
+      "element": 440
+    },
+    {
+      "text": "341113 Lift Mechanic",
+      "element": 473
+    },
+    {
+      "text": "342111 Airconditioning and Refrigeration Mechanic",
+      "element": 274
+    },
+    {
+      "text": "342211 Electrical Linesworker",
+      "element": 472
+    },
+    {
+      "text": "342212 Technical Cable Jointer",
+      "element": 306
+    },
+    {
+      "text": "342311 Business Machine Mechanic",
+      "element": 418
+    },
+    {
+      "text": "342313 Electronic Equipment Trades Worker",
+      "element": 184
+    },
+    {
+      "text": "342314 Electronic Instrument Trades Worker (General)",
+      "element": 218
+    },
+    {
+      "text": "342315 Electronic Instrument Trades Worker (Special Class)",
+      "element": 145
+    },
+    {
+      "text": "342411 Cabler (Data and Telecommunications)",
+      "element": 241
+    },
+    {
+      "text": "342413 Telecommunications Linesworker",
+      "element": 403
+    },
+    {
+      "text": "351111 Baker",
+      "element": 75
+    },
+    {
+      "text": "351112 Pastrycook",
+      "element": 107
+    },
+    {
+      "text": "351211 Butcher or Smallgoods Maker",
+      "element": 372
+    },
+    {
+      "text": "351311 Chef",
+      "element": 11
+    },
+    {
+      "text": "351411 Cook",
+      "element": 86
+    },
+    {
+      "text": "361111 Dog Handler or Trainer",
+      "element": 471
+    },
+    {
+      "text": "361112 Horse Trainer",
+      "element": 375
+    },
+    {
+      "text": "361114 Zookeeper",
+      "element": 475
+    },
+    {
+      "text": "361199 Animal Attendants and Trainers nec",
+      "element": 376
+    },
+    {
+      "text": "361311 Veterinary Nurse",
+      "element": 195
+    },
+    {
+      "text": "362111 Florist",
+      "element": 400
+    },
+    {
+      "text": "362211 Gardener (General)",
+      "element": 398
+    },
+    {
+      "text": "362212 Arborist",
+      "element": 277
+    },
+    {
+      "text": "362213 Landscape Gardener",
+      "element": 389
+    },
+    {
+      "text": "362311 Greenkeeper",
+      "element": 435
+    },
+    {
+      "text": "362411 Nurseryperson",
+      "element": 411
+    },
+    {
+      "text": "391111 Hairdresser",
+      "element": 144
+    },
+    {
+      "text": "392111 Print Finisher",
+      "element": 481
+    },
+    {
+      "text": "392311 Printing Machinist",
+      "element": 310
+    },
+    {
+      "text": "393213 Dressmaker or Tailor",
+      "element": 470
+    },
+    {
+      "text": "393311 Upholsterer",
+      "element": 493
+    },
+    {
+      "text": "394111 Cabinetmaker",
+      "element": 97
+    },
+    {
+      "text": "394211 Furniture Finisher",
+      "element": 494
+    },
+    {
+      "text": "394213 Wood Machinist",
+      "element": 427
+    },
+    {
+      "text": "399111 Boat Builder and Repairer",
+      "element": 254
+    },
+    {
+      "text": "399112 Shipwright",
+      "element": 391
+    },
+    {
+      "text": "399212 Gas or Petroleum Operator",
+      "element": 408
+    },
+    {
+      "text": "399213 Power Generation Plant Operator",
+      "element": 228
+    },
+    {
+      "text": "399411 Jeweller",
+      "element": 483
+    },
+    {
+      "text": "399512 Camera Operator (Film, Television or Video)",
+      "element": 466
+    },
+    {
+      "text": "399514 Make Up Artist",
+      "element": 417
+    },
+    {
+      "text": "399516 Sound Technician",
+      "element": 288
+    },
+    {
+      "text": "399599 Performing Arts Technicians nec",
+      "element": 381
+    },
+    {
+      "text": "411111 Ambulance Officer",
+      "element": 200
+    },
+    {
+      "text": "411112 Intensive Care Ambulance Paramedic",
+      "element": 415
+    },
+    {
+      "text": "411211 Dental Hygienist",
+      "element": 416
+    },
+    {
+      "text": "411213 Dental Technician",
+      "element": 290
+    },
+    {
+      "text": "411214 Dental Therapist",
+      "element": 430
+    },
+    {
+      "text": "411311 Diversional Therapist",
+      "element": 326
+    },
+    {
+      "text": "411411 Enrolled Nurse",
+      "element": 131
+    },
+    {
+      "text": "411611 Massage Therapist",
+      "element": 15
+    },
+    {
+      "text": "411711 Community Worker",
+      "element": 175
+    },
+    {
+      "text": "411712 Disabilities Services Officer",
+      "element": 360
+    },
+    {
+      "text": "411713 Family Support Worker",
+      "element": 8
+    },
+    {
+      "text": "411715 Residential Care Officer",
+      "element": 344
+    },
+    {
+      "text": "411716 Youth Worker",
+      "element": 380
+    },
+    {
+      "text": "441211 Emergency Service Worker",
+      "element": 424
+    },
+    {
+      "text": "451211 Driving Instructor",
+      "element": 439
+    },
+    {
+      "text": "451711 Flight Attendant",
+      "element": 183
+    },
+    {
+      "text": "451815 First Aid Trainer",
+      "element": 455
+    },
+    {
+      "text": "452311 Diving Instructor (Open Water)",
+      "element": 373
+    },
+    {
+      "text": "452312 Gymnastics Coach or Instructor",
+      "element": 422
+    },
+    {
+      "text": "452313 Horse Riding Coach or Instructor",
+      "element": 420
+    },
+    {
+      "text": "452314 Snowsport Instructor",
+      "element": 482
+    },
+    {
+      "text": "452315 Swimming Coach or Instructor",
+      "element": 250
+    },
+    {
+      "text": "452316 Tennis Coach",
+      "element": 300
+    },
+    {
+      "text": "452317 Other Sports Coach or Instructor",
+      "element": 280
+    },
+    {
+      "text": "452321 Sports Development Officer",
+      "element": 198
+    },
+    {
+      "text": "452411 Footballer",
+      "element": 476
+    },
+    {
+      "text": "452413 Jockey",
+      "element": 478
+    },
+    {
+      "text": "452499 Sportspersons nec",
+      "element": 355
+    },
+    {
+      "text": "511111 Contract Administrator",
+      "element": 143
+    },
+    {
+      "text": "511112 Program or Project Administrator",
+      "element": 52
+    },
+    {
+      "text": "599612 Insurance Loss Adjuster",
+      "element": 316
+    },
+    {
+      "text": "599915 Clinical Coder",
+      "element": 259
+    },
+    {
+      "text": "611211 Insurance Agent",
+      "element": 163
+    },
+    {
+      "text": "612112 Property Manager",
+      "element": 182
+    },
+    {
+      "text": "612115 Real Estate Representative",
+      "element": 101
+    },
+    {
+      "text": "639211 Retail Buyer",
+      "element": 276
+    },
+    {
+      "text": "N/A",
+      "element": 1
+    },
+    {
+      "text": "None Provided",
+      "element": 484
+    }
+  ],
+  "Score": [
+    {
+      "text": "N/A",
+      "element": 2
+    },
+    {
+      "text": "10",
+      "element": 22
+    },
+    {
+      "text": "15",
+      "element": 26
+    },
+    {
+      "text": "20",
+      "element": 23
+    },
+    {
+      "text": "25",
+      "element": 17
+    },
+    {
+      "text": "30",
+      "element": 16
+    },
+    {
+      "text": "35",
+      "element": 21
+    },
+    {
+      "text": "40",
+      "element": 14
+    },
+    {
+      "text": "45",
+      "element": 15
+    },
+    {
+      "text": "50",
+      "element": 13
+    },
+    {
+      "text": "55",
+      "element": 8
+    },
+    {
+      "text": "60",
+      "element": 7
+    },
+    {
+      "text": "65",
+      "element": 0
+    },
+    {
+      "text": "70",
+      "element": 9
+    },
+    {
+      "text": "75",
+      "element": 1
+    },
+    {
+      "text": "80",
+      "element": 5
+    },
+    {
+      "text": "85",
+      "element": 6
+    },
+    {
+      "text": "90",
+      "element": 4
+    },
+    {
+      "text": "95",
+      "element": 3
+    },
+    {
+      "text": "100",
+      "element": 11
+    },
+    {
+      "text": "105",
+      "element": 12
+    },
+    {
+      "text": "110",
+      "element": 10
+    },
+    {
+      "text": "115",
+      "element": 19
+    },
+    {
+      "text": "120",
+      "element": 18
+    },
+    {
+      "text": "125",
+      "element": 20
+    },
+    {
+      "text": "130",
+      "element": 24
+    },
+    {
+      "text": "135",
+      "element": 25
+    },
+    {
+      "text": "140",
+      "element": 30
+    },
+    {
+      "text": "145",
+      "element": 31
+    },
+    {
+      "text": "155",
+      "element": 27
+    },
+    {
+      "text": "170",
+      "element": 28
+    },
+    {
+      "text": "180",
+      "element": 29
+    }
+  ]
+}

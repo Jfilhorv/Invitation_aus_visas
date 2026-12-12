@@ -1,0 +1,283 @@
+[
+  {
+    "qLayout": {
+      "qInfo": {
+        "qId": "LDNmqk",
+        "qType": "sn-text"
+      },
+      "qMeta": {
+        "title": "November Update",
+        "description": "",
+        "tags": [],
+        "privileges": [
+          "read",
+          "exportdata"
+        ]
+      },
+      "qExtendsId": "aa773405-7a5b-4bca-8d78-8815f5170617",
+      "qSelectionInfo": {},
+      "qHyperCube": {
+        "qSize": {
+          "qcx": 0,
+          "qcy": 0
+        },
+        "qDimensionInfo": [],
+        "qMeasureInfo": [],
+        "qEffectiveInterColumnSortOrder": [],
+        "qGrandTotalRow": [],
+        "qDataPages": [
+          {
+            "qMatrix": [],
+            "qTails": [],
+            "qArea": {
+              "qLeft": 0,
+              "qTop": 0,
+              "qWidth": 0,
+              "qHeight": 0
+            }
+          }
+        ],
+        "qPivotDataPages": [],
+        "qStackedDataPages": [],
+        "qMode": "S",
+        "qNoOfLeftDims": -1,
+        "qTreeNodesOnDim": [],
+        "qColumnOrder": []
+      },
+      "script": "",
+      "filter": null,
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "disableNavMenu": true,
+      "showDetails": true,
+      "showDetailsExpression": false,
+      "components": [],
+      "visualization": "sn-text",
+      "version": "1.6.2",
+      "text": "{\"root\":{\"children\":[{\"children\":[{\"detail\":0,\"format\":1,\"mode\":\"normal\",\"style\":\"color: #f93f17;font-size: 20px;\",\"text\":\"Please Note\",\"type\":\"text\",\"version\":1},{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"color: #f93f17;font-size: 20px;\",\"text\":\" \",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1,\"textFormat\":1,\"textStyle\":\"color: #f93f17;font-size: 20px;\"},{\"children\":[{\"detail\":0,\"format\":1,\"mode\":\"normal\",\"style\":\"color: #f93f17;font-size: 20px;\",\"text\":\"The next update of this application on 2nd December 2026 will only have data up until 24th November 2026. This will be the last data update.\",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1,\"textFormat\":1,\"textStyle\":\"color: #f93f17;font-size: 20px;\"}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+      "fontsUsed": [],
+      "images": [],
+      "extensionMeta": {
+        "translationKey": "Object.Text",
+        "icon": "text-object",
+        "iconChar": "puzzle",
+        "isLibraryItem": true,
+        "visible": true,
+        "name": "Text",
+        "description": "Display text, links, and measures. Add tables with rows and columns. Format and color the text. Add background image and color.",
+        "descriptionKey": "Template.preview.description.Text",
+        "template": "sn-text",
+        "iconPath": "M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z",
+        "isThirdParty": true,
+        "section": "Dashboard objects",
+        "version": "1.6.1",
+        "author": "QlikTech International AB",
+        "type": "visualization",
+        "supernova": true,
+        "bundle": {
+          "id": "qlik-dashboard-bundle",
+          "name": "Qlik Dashboard bundle",
+          "description": "This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under \"Charts\".\n\nFor limitations and support conditions, see the documentation."
+        },
+        "installer": "QlikExtensionBundler"
+      },
+      "masterVersion": 0.96
+    }
+  },
+  {
+    "qLayout": {
+      "qInfo": {
+        "qId": "WpdPJ",
+        "qType": "text-image"
+      },
+      "qMeta": {
+        "privileges": [
+          "read",
+          "exportdata"
+        ]
+      },
+      "qSelectionInfo": {},
+      "qHyperCube": {
+        "qSize": {
+          "qcx": 2,
+          "qcy": 1
+        },
+        "qDimensionInfo": [],
+        "qMeasureInfo": [
+          {
+            "qFallbackTitle": "EOI Max Data",
+            "qApprMaxGlyphCount": 10,
+            "qCardinal": 0,
+            "qSortIndicator": "D",
+            "qNumFormat": {
+              "qType": "D",
+              "qnDec": 0,
+              "qUseThou": 0,
+              "qFmt": "DD/MM/YYYY"
+            },
+            "qMin": 46356,
+            "qMax": 46356,
+            "qAttrExprInfo": [],
+            "qAttrDimInfo": [],
+            "qTrendLines": [],
+            "autoSort": true,
+            "cId": "SDswKYA",
+            "numFormatFromTemplate": true
+          },
+          {
+            "qFallbackTitle": "=reloadtime()",
+            "qApprMaxGlyphCount": 22,
+            "qCardinal": 0,
+            "qSortIndicator": "D",
+            "qNumFormat": {
+              "qType": "TS",
+              "qnDec": 0,
+              "qUseThou": 0,
+              "qFmt": "DD/MM/YYYY hh:mm:ss[.fff] TT"
+            },
+            "qMin": 46358.43815081019,
+            "qMax": 46358.43815081019,
+            "qIsAutoFormat": true,
+            "qAttrExprInfo": [],
+            "qAttrDimInfo": [],
+            "qTrendLines": [],
+            "autoSort": true,
+            "cId": "AfgQ",
+            "numFormatFromTemplate": true
+          }
+        ],
+        "qEffectiveInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qGrandTotalRow": [
+          {
+            "qText": "30/11/2026",
+            "qNum": 46356,
+            "qElemNumber": -1,
+            "qState": "X",
+            "qIsTotalCell": true
+          },
+          {
+            "qText": "02/12/2026 10:30:56 AM",
+            "qNum": 46358.43815081019,
+            "qElemNumber": -1,
+            "qState": "X",
+            "qIsTotalCell": true
+          }
+        ],
+        "qDataPages": [],
+        "qPivotDataPages": [],
+        "qStackedDataPages": [],
+        "qMode": "S",
+        "qNoOfLeftDims": -1,
+        "qTreeNodesOnDim": [],
+        "qColumnOrder": []
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[%[This Dashboard was developed to work best in Chrome, with a resolution of 1920 x 1080.  Other compatible browsers include Safari, Edge and FireFox; IE is not supported and may result in rendering issues.](4)]({\"index\":10,\"color\":\"#f93f17\"})](inherit)^[#[#[%[\n](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})](inherit)^[%[#[%[**SkillSelect Expression of Interest \\(EOI\\) statistics.**](4)]({\"index\":6,\"color\":\"#4477aa\"})](4)](inherit)^[#[#[%[\n](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[#[%[You can use keyboard shortcuts ‘Ctrl –‘ to zoom out and ‘Ctrl +’ to zoom in to fit sheets to your screen.](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[\n]({\"index\":15,\"color\":\"#000000\"})](inherit)^[^[#[%[SkillSelect is an online system administered by the Department of Home Affairs.  ](4)]({\"index\":15,\"color\":\"#000000\"})%[#[Skilled workers or business people from overseas can submit an EOI in SkillSelect ]({\"index\":15,\"color\":\"#000000\"})#[if they are ]({\"index\":15,\"color\":\"#000000\"})](4)#[%[interested in migrating to Australia.](4)]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[\n]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[%[The dashboard contains statistics from information entered into an EOI. Users can select fields in the ‘Fields Selections’ screen and export data into an Excel spreadsheet.\n \nResults returned in the dashboard are a snapshot of SkillSelect data for the selected month and are taken as at the last day of the month.\n \nPlease note:](4)]({\"index\":15,\"color\":\"#000000\"})#[%[\n…](2)]({\"index\":1,\"color\":\"#ffffff\"})%[#[**·** ]({\"index\":15,\"color\":\"#000000\"})#[%[      Counts which are less than 20 are shown as ‘&lt;20’.\n](4)]({\"index\":15,\"color\":\"#000000\"})#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})#[%[**·** ](5)]({\"index\":15,\"color\":\"#000000\"})](5)#[%[The counts are of EOIs and not necessarily individuals, as a person may enter multiple EOIs. ](4)]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[^[%[#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})#[%[**·** ](5)]({\"index\":15,\"color\":\"#000000\"})Statistics accessible via the SkillSelect Dashboard are a snapshot of data captured from the SkillSelect System as at a point in time.  Updates on the SkillSelect System will not be reflected in the SkillSelect Dashboard until the next month’s release.  The SkillSelect Dashboard is intended to give insight to overall summaries of the SkillSelect dataset, and not a live real\\-time reporting capability.](4)](inherit)^[%[#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})#[%[**·** ](5)]({\"index\":15,\"color\":\"#000000\"})The SkillSelect System is a live database and statistics will vary due to changes that can occur within an EOI.  Changes include but are not limited to;  EOI status, point score and visa subclass.](4)](inherit)\n]({\"index\":15,\"color\":\"#000000\"})](inherit)](inherit)^[#[%[\n](4)]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[\n]({\"index\":15,\"color\":\"#000000\"})](inherit)^[^[**~%[Currency of Data:](2)~**](inherit)^[#[%[Data Last Loaded into Dashboard: =[](AfgQ)](1)]({\"index\":-1,\"color\":\"#29518b\"})](inherit)^[#[%[EOI Data Current To: =[](SDswKYA)](1)]({\"index\":-1,\"color\":\"#2a9fc6\"})](inherit)^[\n](inherit)](inherit)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qLayout": {
+      "qInfo": {
+        "qId": "UmrNjw",
+        "qType": "sn-text"
+      },
+      "qMeta": {
+        "title": "November Update",
+        "description": "",
+        "tags": [],
+        "privileges": [
+          "read",
+          "exportdata"
+        ]
+      },
+      "qExtendsId": "aa773405-7a5b-4bca-8d78-8815f5170617",
+      "qSelectionInfo": {},
+      "qHyperCube": {
+        "qSize": {
+          "qcx": 0,
+          "qcy": 0
+        },
+        "qDimensionInfo": [],
+        "qMeasureInfo": [],
+        "qEffectiveInterColumnSortOrder": [],
+        "qGrandTotalRow": [],
+        "qDataPages": [
+          {
+            "qMatrix": [],
+            "qTails": [],
+            "qArea": {
+              "qLeft": 0,
+              "qTop": 0,
+              "qWidth": 0,
+              "qHeight": 0
+            }
+          }
+        ],
+        "qPivotDataPages": [],
+        "qStackedDataPages": [],
+        "qMode": "S",
+        "qNoOfLeftDims": -1,
+        "qTreeNodesOnDim": [],
+        "qColumnOrder": []
+      },
+      "script": "",
+      "filter": null,
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "disableNavMenu": true,
+      "showDetails": true,
+      "showDetailsExpression": false,
+      "components": [],
+      "visualization": "sn-text",
+      "version": "1.6.2",
+      "text": "{\"root\":{\"children\":[{\"children\":[{\"detail\":0,\"format\":1,\"mode\":\"normal\",\"style\":\"color: #f93f17;font-size: 20px;\",\"text\":\"Please Note\",\"type\":\"text\",\"version\":1},{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"color: #f93f17;font-size: 20px;\",\"text\":\" \",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1,\"textFormat\":1,\"textStyle\":\"color: #f93f17;font-size: 20px;\"},{\"children\":[{\"detail\":0,\"format\":1,\"mode\":\"normal\",\"style\":\"color: #f93f17;font-size: 20px;\",\"text\":\"The next update of this application on 2nd December 2026 will only have data up until 24th November 2026. This will be the last data update.\",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1,\"textFormat\":1,\"textStyle\":\"color: #f93f17;font-size: 20px;\"}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+      "fontsUsed": [],
+      "images": [],
+      "extensionMeta": {
+        "translationKey": "Object.Text",
+        "icon": "text-object",
+        "iconChar": "puzzle",
+        "isLibraryItem": true,
+        "visible": true,
+        "name": "Text",
+        "description": "Display text, links, and measures. Add tables with rows and columns. Format and color the text. Add background image and color.",
+        "descriptionKey": "Template.preview.description.Text",
+        "template": "sn-text",
+        "iconPath": "M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z",
+        "isThirdParty": true,
+        "section": "Dashboard objects",
+        "version": "1.6.1",
+        "author": "QlikTech International AB",
+        "type": "visualization",
+        "supernova": true,
+        "bundle": {
+          "id": "qlik-dashboard-bundle",
+          "name": "Qlik Dashboard bundle",
+          "description": "This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under \"Charts\".\n\nFor limitations and support conditions, see the documentation."
+        },
+        "installer": "QlikExtensionBundler"
+      },
+      "masterVersion": 0.96
+    }
+  }
+]

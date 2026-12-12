@@ -1,0 +1,151 @@
+{
+  "qLayout": {
+    "qTitle": "hSKLS02 SkillSelect EOI Summary Data_LIVE",
+    "qFileName": "aaac76b5-ad30-477e-9ca0-472f8ab57fc8",
+    "qLastReloadTime": "2026-12-01T23:30:56.230Z",
+    "qHasScript": true,
+    "qStateNames": [],
+    "qMeta": {},
+    "qLocaleInfo": {
+      "qDecimalSep": ".",
+      "qThousandSep": ",",
+      "qListSep": ";",
+      "qMoneyDecimalSep": ".",
+      "qMoneyThousandSep": ",",
+      "qCurrentYear": 2025,
+      "qMoneyFmt": "$#,##0.00;-$#,##0.00",
+      "qTimeFmt": "hh:mm:ss TT",
+      "qDateFmt": "DD/MM/YYYY",
+      "qTimestampFmt": "DD/MM/YYYY hh:mm:ss[.fff] TT",
+      "qCalendarStrings": {
+        "qDayNames": [
+          "Mon.",
+          "Tue.",
+          "Wed.",
+          "Thu.",
+          "Fri.",
+          "Sat.",
+          "Sun."
+        ],
+        "qMonthNames": [
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "qLongDayNames": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "qLongMonthNames": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ]
+      },
+      "qFirstWeekDay": 6,
+      "qBrokenWeeks": true,
+      "qReferenceDay": 0,
+      "qFirstMonthOfYear": 1,
+      "qCollation": "en-AU",
+      "qNumericalAbbreviation": "3:k;6:M;9:G;12:T;15:P;18:E;21:Z;24:Y;-3:m;-6:μ;-9:n;-12:p;-15:f;-18:a;-21:z;-24:y"
+    },
+    "qHasData": true,
+    "qThumbnail": {
+      "qUrl": "/appcontent/aaac76b5-ad30-477e-9ca0-472f8ab57fc8/SkillSelectLogoExternalOnlyDP.png"
+    },
+    "qUnsupportedFeatures": [],
+    "qUsage": "ANALYTICS",
+    "createdDate": "2020-05-13T07:46:08.150Z",
+    "modifiedDate": "2026-12-01T23:31:10.952Z",
+    "published": true,
+    "publishTime": "2026-11-23T19:11:58.661Z",
+    "privileges": [
+      "read",
+      "exportdata"
+    ],
+    "description": "This version uses combined table of EOI, Visa and Points in a single table to improve performance on the front end.",
+    "dynamicColor": "hsla(98,18%,43%,1)",
+    "create": [
+      {
+        "resource": "sheet",
+        "canCreate": false
+      },
+      {
+        "resource": "bookmark",
+        "canCreate": false
+      },
+      {
+        "resource": "snapshot",
+        "canCreate": false
+      },
+      {
+        "resource": "story",
+        "canCreate": false
+      },
+      {
+        "resource": "dimension",
+        "canCreate": false
+      },
+      {
+        "resource": "measure",
+        "canCreate": false
+      },
+      {
+        "resource": "masterobject",
+        "canCreate": false
+      },
+      {
+        "resource": "sheetgroup",
+        "canCreate": false
+      },
+      {
+        "resource": "folderconnection",
+        "canCreate": false
+      },
+      {
+        "resource": "oledbconnection",
+        "canCreate": false
+      },
+      {
+        "resource": "odbcconnection",
+        "canCreate": false
+      },
+      {
+        "resource": "internetconnection",
+        "canCreate": false
+      },
+      {
+        "resource": "customconnection",
+        "canCreate": false
+      }
+    ],
+    "stream": {
+      "id": "aaec8d41-5201-43ab-809f-3063750dfafd",
+      "name": "Everyone"
+    },
+    "canCreateDataConnections": false
+  }
+}

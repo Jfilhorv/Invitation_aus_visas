@@ -1,0 +1,99 @@
+﻿round_date,visa,stream,state,anzsco,occupation_published,unit_group_published,historical_tier,invitations_issued,coverage,source,document,page
+2026-06-04,189,PTS,,251211,medical diagnostic radiographer,Medical Imaging Professionals,1,43,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,251411,optometrist,Optometrists and Orthoptists,1,11,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,252411,occupational therapist,Occupational Therapists,1,118,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,252511,physiotherapist,Physiotherapists,1,186,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,252611,podiatrist,Podiatrists,1,8,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,252711,audiologist,Speech Professionals and Audiologists,1,25,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,252712,speech pathologist,Speech Professionals and Audiologists,1,85,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,253111,general practitioner,General Practitioners and Resident Medical officers,1,376,visible_rows_only,FA26-06-00473,6,265
+2026-06-04,189,PTS,,253321,paediatrician,Internal Medicine Specialists,1,5,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,253411,psychiatrist,Psychiatrists,1,8,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,253912,emergency medicine specialist,Other Medical Practitioners,1,20,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,253999,medical practitioners (nec),Other Medical Practitioners,1,293,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254111,midwife,Midwives,1,29,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254412,registered nurse (aged care),Registered Nurses,1,311,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254414,registered nurse (community health),Registered Nurses,1,15,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254415,registered nurse (critical care and emerg,Registered Nurses,1,195,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254417,registered nurse (disability and rehabilit,Registered Nurses,1,20,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254418,registered nurse (medical),Registered Nurses,1,176,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254421,registered nurse (medical practice),Registered Nurses,1,23,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254422,registered nurse (mental health),Registered Nurses,1,99,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254423,registered nurse (perioperative),Registered Nurses,1,81,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254424,registered nurse (surgical),Registered Nurses,1,81,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254425,registered nurse (paediatrics),Registered Nurses,1,42,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,254499,registered nurses (nec),Registered Nurses,1,1711,visible_rows_only,FA26-06-00473,6,266
+2026-06-04,189,PTS,,134111,child care centre manager,Child Care Centre Managers,2,5,visible_rows_only,FA26-06-00473,6,267
+2026-06-04,189,PTS,,241411,secondary school teacher,Secondary School Teachers,2,594,visible_rows_only,FA26-06-00473,6,267
+2026-06-04,189,PTS,,241511,special needs teacher,Special Education Teachers,2,8,visible_rows_only,FA26-06-00473,6,267
+2026-06-04,189,PTS,,272311,clinical psychologist,Psychologists,2,7,visible_rows_only,FA26-06-00473,6,267
+2026-06-04,189,PTS,,272399,psychologists (nec),Psychologists,2,87,visible_rows_only,FA26-06-00473,6,267
+2026-06-04,189,PTS,,272511,social worker,Social Workers,2,496,visible_rows_only,FA26-06-00473,6,267
+2026-06-04,189,PTS,,133111,construction project manager,Construction Managers,3,443,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,133211,engineering manager,Engineering Managers,3,46,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,134213,primary health organisation manager,Health and Welfare Services Managers,3,13,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,139911,arts administrator or manager,Other Specialist Managers,3,18,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,139912,environmental manager,Other Specialist Managers,3,39,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,211112,dancer or choreographer,"Actors, Dancers and Other Entertainers",3,5,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,211213,musician (instrumental),Music Professionals,3,7,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,224111,actuary,"Actuaries, Mathematicians and Statisticians",3,24,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,224113,statistician,"Actuaries, Mathematicians and Statisticians",3,128,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,224311,economist,Economists,3,100,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,224511,land economist,Land Economists and Valuers,3,16,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,224512,valuer,Land Economists and Valuers,3,33,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,224711,management consultant,Management and Organisation Analysts,3,298,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,232111,architect,Architects and Landscape Architects,3,112,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,232112,landscape architect,Architects and Landscape Architects,3,15,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,232212,surveyor,Cartographers and Surveyors,3,21,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,232214,other spatial scientist,Cartographers and Surveyors,3,47,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,233411,electronics engineer,Electronics Engineers,3,17,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,233611,mining engineer (excluding petroleum),Mining Engineers,3,134,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,233612,petroleum engineer,Mining Engineers,3,85,visible_rows_only,FA26-06-00473,6,268
+2026-06-04,189,PTS,,234111,agricultural consultant,Agricultural and Forestry Scientists,3,161,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234112,agricultural scientist,Agricultural and Forestry Scientists,3,105,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234113,forester,Agricultural and Forestry Scientists,3,8,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234211,chemist,"Chemists, and Food and Wine Scientists",3,55,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234212,food technologist,"Chemists, and Food and Wine Scientists",3,82,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234312,environmental consultant,Environmental Scientists,3,167,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234313,environmental research scientist,Environmental Scientists,3,65,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234399,environmental scientist (nec),Environmental Scientists,3,18,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234412,geophysicist,Geologists Geophysicists and Hydrogeologists,3,12,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234413,hydrogeologist,Geologists Geophysicists and Hydrogeologists,3,13,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234511,life scientist (general),Life Scientists,3,20,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234514,biotechnologist,Life Scientists,3,12,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234516,marine biologist,Life Scientists,3,5,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234517,microbiologist,Life Scientists,3,5,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234599,life scientists (nec),Life Scientists,3,5,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234611,medical laboratory scientist,Medical Laboratory Scientists,3,153,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234711,veterinarian,Veterinarians,3,138,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234912,metallurgist,Other Natural and Physical Science Professionals,3,23,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234914,physicist,Other Natural and Physical Science Professionals,3,41,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,234999,natural and physical science profession,Other Natural and Physical Science Professionals,3,21,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,252111,chiropractor,Chiropractors and Osteopaths,3,21,visible_rows_only,FA26-06-00473,6,269
+2026-06-04,189,PTS,,252112,osteopath,Chiropractors and Osteopaths,3,5,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,271311,solicitor,Solicitors,3,423,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,312311,electrical engineering draftsperson,Electrical Engineering Draftspersons and Technicians,3,19,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,312312,electrical engineering technician,Electrical Engineering Draftspersons and Technicians,3,78,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,321111,automotive electrician,Automotive Electricians,3,8,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,322311,metal fabricator,Structural Steel and Welding Trades Workers,3,14,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,322313,welder (first class),Structural Steel and Welding Trades Workers,3,76,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,323211,fitter (general),Metal Fitters and Machinists,3,24,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,331111,bricklayer,Bricklayers and Stonemasons,3,100,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,331211,carpenter and joiner,Carpenters and Joiners,3,47,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,331212,carpenter,Carpenters and Joiners,3,808,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,331213,joiner,Carpenters and Joiners,3,7,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,333111,glazier,Glaziers,3,11,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,333211,fibrous plasterer,Plasterers,3,9,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,333212,solid plasterer,Plasterers,3,25,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,333411,wall and floor tiler,Wall and Floor Tilers,3,114,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,334111,plumber (general),Plumbers,3,31,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,334112,airconditioning and mechanical services,Plumbers,3,11,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,334115,roof plumber,Plumbers,3,6,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,341111,electrician (general),Electricians,3,121,visible_rows_only,FA26-06-00473,6,270
+2026-06-04,189,PTS,,342313,electronic equipment trades worker,Electronics Trades Workers,3,19,visible_rows_only,FA26-06-00473,6,271
+2026-06-04,189,PTS,,342315,electronic instrument trades worker (spe,Electronics Trades Workers,3,6,visible_rows_only,FA26-06-00473,6,271
+2026-06-04,189,PTS,,394111,cabinetmaker,Cabinetmakers,3,7,visible_rows_only,FA26-06-00473,6,271
+2026-06-04,189,PTS,,399111,boat builder and repairer,Boat Builders and Shipwrights,3,8,visible_rows_only,FA26-06-00473,6,271
+2026-06-04,189,PTS,,452316,tennis coach,"Sports Coaches, Instructors and Officials",3,7,visible_rows_only,FA26-06-00473,6,271
+2026-06-04,189,PTS,,261211,multimedia specialist,Multimedia Specialists and Web Developers,4,24,visible_rows_only,FA26-06-00473,6,272
+2026-06-04,189,PTS,,263311,telecommunications engineer,Telecommunications Engineering Professionals,4,22,visible_rows_only,FA26-06-00473,6,272

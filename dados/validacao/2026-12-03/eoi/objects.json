@@ -1,0 +1,3183 @@
+[
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "1fbfd90f-e36c-44b9-a078-a7c78a46792c",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Dashboard Results Table: EOI by Visa Type and Status",
+        "description": "This sheet will display aggregated data"
+      },
+      "qStateName": "FOI Set 3",
+      "rank": 0.265625,
+      "thumbnail": {
+        "qStaticContentUrlDef": {}
+      },
+      "columns": 36,
+      "rows": 18,
+      "cells": [
+        {
+          "name": "eymDb",
+          "type": "table",
+          "col": 0,
+          "row": 0,
+          "colspan": 36,
+          "rowspan": 18,
+          "bounds": {
+            "y": 0,
+            "x": 0,
+            "width": 100,
+            "height": 100
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      },
+      "gridResolution": "large",
+      "layoutOptions": {
+        "mobileLayout": "LIST"
+      },
+      "labelExpression": ""
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "eymDb",
+        "qType": "table"
+      },
+      "qMetaDef": {},
+      "qStateName": "$",
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qLibraryId": "jGtkKpp",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": false,
+              "cId": "UysfFcP",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qNullSuppression": true,
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "hjjpxgT",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [
+                "Date of Effect"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qReverseSort": true,
+              "qActiveField": 0,
+              "autoSort": false,
+              "cId": "jhuxjTC",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "right"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qNullSuppression": true,
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowSubmittedOn = 'Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "pueJCb",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "yYnfjgS",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qNullSuppression": true,
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "nkUZvC",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [
+                "Occupation Group"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "PHUZMC",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {
+              "qv": "Totals"
+            },
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowOccupationGroups='Y'"
+              },
+              "qMsg": {}
+            },
+            "othersLabel": "Others"
+          },
+          {
+            "qLibraryId": "eEDpb",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [
+                "Occupation ID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "pkSk",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowOccupations='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "PWKmjCA",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [
+                "EOI Status"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qReverseSort": true,
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "BtdSLYd",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "mwWJMwm",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [
+                "Points"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "QeSkJ",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qNullSuppression": true,
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowPoints='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "DTebhq",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "RNYzJZA",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowPartnerSkillsScore='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "0c29923b-235c-4004-b521-7221506dff75",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qReverseSort": true,
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "KVrF",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowEnglishLanguageScore ='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "byrn",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "QUmfr",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": false,
+                "align": "right"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowAustralianStudy='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "73dc9767-3395-4be9-97e4-46bfe1578f67",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "yGLeBL",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": false,
+                "align": "right"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowRegionalStudy='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "JwurTw",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "mzNAujj",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": false,
+                "align": "right"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowSpecialistEducation='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "EKEsNRB",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "KmJmAxQ",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": true,
+                "align": "left"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowEOINomState='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "27aa13ad-c785-49b1-bd97-20228beaa495",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "AjZsPTr",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": false,
+                "align": "right"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowEduCommLanguageQual='Y'"
+              },
+              "qMsg": {}
+            }
+          },
+          {
+            "qLibraryId": "sEAEPB",
+            "qDef": {
+              "qGrouping": "N",
+              "qFieldDefs": [],
+              "qFieldLabels": [],
+              "qSortCriterias": [
+                {
+                  "qSortByNumeric": 1,
+                  "qSortByAscii": 1,
+                  "qSortByLoadOrder": 1,
+                  "qExpression": {}
+                }
+              ],
+              "qNumberPresentations": [],
+              "qActiveField": 0,
+              "autoSort": true,
+              "cId": "kQeXb",
+              "othersLabel": "Others",
+              "textAlign": {
+                "auto": false,
+                "align": "right"
+              },
+              "representation": {
+                "type": "text",
+                "urlLabel": ""
+              }
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {
+                "qv": "10"
+              },
+              "qOtherLimit": {
+                "qv": "0"
+              },
+              "qOtherLimitMode": "OTHER_GE_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qOtherLabel": {
+              "qv": "Others"
+            },
+            "qTotalLabel": {},
+            "qCalcCond": {},
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCondition": {
+              "qCond": {
+                "qv": "vShowEmpProfessionalYear ='Y'"
+              },
+              "qMsg": {}
+            }
+          }
+        ],
+        "qMeasures": [
+          {
+            "qLibraryId": "fPpzEmW",
+            "qDef": {
+              "qTags": [],
+              "qGrouping": "N",
+              "qNumFormat": {
+                "qType": "U",
+                "qnDec": 10,
+                "qUseThou": 0
+              },
+              "qAggrFunc": "Expr",
+              "qAccumulate": 0,
+              "qActiveExpression": 0,
+              "qExpressions": [],
+              "autoSort": true,
+              "cId": "WPpTnu",
+              "numFormatFromTemplate": true,
+              "textAlign": {
+                "auto": false,
+                "align": "right"
+              }
+            },
+            "qSortBy": {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            },
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCond": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qTrendLines": [],
+            "qMiniChartDef": {
+              "qSortBy": {
+                "qExpression": {}
+              },
+              "qOtherTotalSpec": {
+                "qOtherMode": "OTHER_OFF",
+                "qOtherCounted": {},
+                "qOtherLimit": {},
+                "qOtherLimitMode": "OTHER_GT_LIMIT",
+                "qForceBadValueKeeping": true,
+                "qApplyEvenWhenPossiblyWrongResult": true,
+                "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                "qTotalMode": "TOTAL_OFF",
+                "qReferencedExpression": {}
+              },
+              "qMaxNumberPoints": -1,
+              "qAttributeExpressions": []
+            }
+          }
+        ],
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          6,
+          15
+        ],
+        "qSuppressZero": true,
+        "qSuppressMissing": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {
+          "qv": "if(GetSelectedCount([As At Month])<>1,0,if(vSelectionsCounter > vSelectionsLimit or vFiltersCounter > vSelectionsLimit,0,1))"
+        },
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {
+            "qv": "if(GetSelectedCount([As At Month])<>1,0,if(vSelectionsCounter > vSelectionsLimit or vFiltersCounter > vSelectionsLimit,0,1))"
+          },
+          "qMsg": {
+            "qv": "=if(GetSelectedCount([As At Month])<>1,'Please select ONE \"As At Month\" from the list on the Parameters page',\r\nif(vSelectionsCounter > vSelectionsLimit or vFiltersCounter > vSelectionsLimit,'You have selected too many columns to display and/or too many filters.  Please change your filters and/or display columns.'))"
+          }
+        },
+        "qColumnOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "columnOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "columnWidths": [
+          85,
+          104,
+          278,
+          350,
+          328,
+          79,
+          50,
+          105,
+          84,
+          78,
+          87,
+          103,
+          94,
+          -1,
+          94,
+          88
+        ],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        },
+        "customErrorMessage": {
+          "calcCond": ""
+        }
+      },
+      "showTitles": true,
+      "title": {
+        "qStringExpression": {
+          "qExpr": "=$(vSelections)"
+        }
+      },
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "components": [],
+      "totals": {
+        "show": false,
+        "position": "noTotals",
+        "label": "Totals"
+      },
+      "scrolling": {
+        "keepFirstColumnInView": false,
+        "horizontal": true
+      },
+      "multiline": {
+        "wrapTextInHeaders": true,
+        "wrapTextInCells": true
+      },
+      "visualization": "table",
+      "qLayoutExclude": {
+        "disabled": {
+          "qExtendsId": ""
+        },
+        "quarantine": {
+          "pivotInterColSortOrder": [
+            0
+          ],
+          "noOfLeftDims": {
+            "qHyperCubeDef.qNoOfLeftDims": 1
+          },
+          "pivotTableColumnWidths": {
+            "qHyperCubeDef.columnWidths": [
+              [
+                212
+              ],
+              [
+                null
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "799018bf-5805-4685-8f99-2af996e08197",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "EOI Parameters",
+        "description": "Use this sheet to set global parameters such as which Visa Type, Points, ANZSCO Groups etc"
+      },
+      "rank": 0.125,
+      "thumbnail": {
+        "qStaticContentUrlDef": {}
+      },
+      "columns": 36,
+      "rows": 18,
+      "cells": [
+        {
+          "name": "ABAjc",
+          "type": "filterpane",
+          "col": 0,
+          "row": 4,
+          "colspan": 4,
+          "rowspan": 5,
+          "bounds": {
+            "y": 22.22222222222222,
+            "x": 0,
+            "width": 11.11111111111111,
+            "height": 27.77777777777778
+          }
+        },
+        {
+          "name": "bwMu",
+          "type": "text-image",
+          "col": 27,
+          "row": 13,
+          "colspan": 7,
+          "rowspan": 4,
+          "bounds": {
+            "y": 72.22222222222221,
+            "x": 75,
+            "width": 19.444444444444446,
+            "height": 22.22222222222222
+          }
+        },
+        {
+          "name": "qLjg",
+          "type": "text-image",
+          "col": 27,
+          "row": 9,
+          "colspan": 7,
+          "rowspan": 4,
+          "bounds": {
+            "y": 50,
+            "x": 75,
+            "width": 19.444444444444446,
+            "height": 22.22222222222222
+          }
+        },
+        {
+          "name": "cVSPfNP",
+          "type": "container",
+          "col": 7,
+          "row": 9,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 50,
+            "x": 19.444444444444446,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "GpMGV",
+          "type": "container",
+          "col": 12,
+          "row": 9,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 50,
+            "x": 33.33333333333333,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "aRdKz",
+          "type": "container",
+          "col": 17,
+          "row": 9,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 50,
+            "x": 47.22222222222222,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "BYhuYPj",
+          "type": "container",
+          "col": 22,
+          "row": 9,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 50,
+            "x": 61.111111111111114,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "QYJpY",
+          "type": "container",
+          "col": 7,
+          "row": 12,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 66.66666666666666,
+            "x": 19.444444444444446,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "JkgHRm",
+          "type": "container",
+          "col": 12,
+          "row": 12,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 66.66666666666666,
+            "x": 33.33333333333333,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "HdkEvF",
+          "type": "container",
+          "col": 17,
+          "row": 12,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 66.66666666666666,
+            "x": 47.22222222222222,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "Hhwhd",
+          "type": "container",
+          "col": 22,
+          "row": 12,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 66.66666666666666,
+            "x": 61.111111111111114,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "bnZWyYM",
+          "type": "container",
+          "col": 7,
+          "row": 15,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 83.33333333333334,
+            "x": 19.444444444444446,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "UsQchCc",
+          "type": "container",
+          "col": 12,
+          "row": 15,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 83.33333333333334,
+            "x": 33.33333333333333,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "HBPAvA",
+          "type": "container",
+          "col": 17,
+          "row": 15,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 83.33333333333334,
+            "x": 47.22222222222222,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "FnmnDSj",
+          "type": "container",
+          "col": 22,
+          "row": 15,
+          "colspan": 5,
+          "rowspan": 3,
+          "bounds": {
+            "y": 83.33333333333334,
+            "x": 61.111111111111114,
+            "width": 13.88888888888889,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "SuECSFL",
+          "type": "container",
+          "col": 0,
+          "row": 0,
+          "colspan": 16,
+          "rowspan": 4,
+          "bounds": {
+            "y": 0,
+            "x": 0,
+            "width": 44.44444444444444,
+            "height": 22.22222222222222
+          }
+        },
+        {
+          "name": "PPCVTjP",
+          "type": "container",
+          "col": 16,
+          "row": 0,
+          "colspan": 20,
+          "rowspan": 3,
+          "bounds": {
+            "y": 0,
+            "x": 44.44444444444444,
+            "width": 55.55555555555556,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "ujbVc",
+          "type": "container",
+          "col": 16,
+          "row": 3,
+          "colspan": 6,
+          "rowspan": 3,
+          "bounds": {
+            "y": 16.666666666666664,
+            "x": 44.44444444444444,
+            "width": 16.666666666666664,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "MEwrNCq",
+          "type": "container",
+          "col": 7,
+          "row": 6,
+          "colspan": 29,
+          "rowspan": 3,
+          "bounds": {
+            "y": 33.33333333333333,
+            "x": 19.444444444444446,
+            "width": 80.55555555555556,
+            "height": 16.666666666666664
+          }
+        },
+        {
+          "name": "LDNmqk",
+          "type": "sn-text",
+          "col": 0,
+          "row": 9,
+          "colspan": 7,
+          "rowspan": 9,
+          "bounds": {
+            "y": 50,
+            "x": 0,
+            "width": 19.444444444444446,
+            "height": 50
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      },
+      "gridResolution": "large",
+      "layoutOptions": {
+        "mobileLayout": "LIST",
+        "extendable": false,
+        "sheetMode": "RESPONSIVE"
+      },
+      "height": 100,
+      "actions": [
+        {
+          "actionLabel": "",
+          "actionType": "selectMatchingValues",
+          "bookmark": "",
+          "field": "As At Month",
+          "variable": "",
+          "showSystemVariables": false,
+          "softLock": false,
+          "value": {
+            "qStringExpression": {
+              "qExpr": "=Date#(Date(vDataMaxDate,'MM/YYYY'),'MM/YYYY')"
+            }
+          },
+          "cId": "KpdQRYa"
+        }
+      ],
+      "gridMode": "edit"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "d377b961-2882-4b8e-9b24-624fcbec4253",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qTags": [],
+              "qGrouping": "N",
+              "qDef": "=Date#(Date(vDataMaxDate,'MM/YYYY'),'MM/YYYY')",
+              "qNumFormat": {
+                "qType": "U",
+                "qnDec": 10,
+                "qUseThou": 0
+              },
+              "qAccumulate": 0,
+              "qActiveExpression": 0,
+              "qExpressions": [],
+              "autoSort": true,
+              "cId": "HVSVJTS",
+              "numFormatFromTemplate": true
+            },
+            "qSortBy": {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            },
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCond": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qTrendLines": [],
+            "qMiniChartDef": {
+              "qSortBy": {
+                "qExpression": {}
+              },
+              "qOtherTotalSpec": {
+                "qOtherMode": "OTHER_OFF",
+                "qOtherCounted": {},
+                "qOtherLimit": {},
+                "qOtherLimitMode": "OTHER_GT_LIMIT",
+                "qForceBadValueKeeping": true,
+                "qApplyEvenWhenPossiblyWrongResult": true,
+                "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                "qTotalMode": "TOTAL_OFF",
+                "qReferencedExpression": {}
+              },
+              "qMaxNumberPoints": -1,
+              "qAttributeExpressions": []
+            }
+          }
+        ],
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": {
+        "qStringExpression": {
+          "qExpr": "'STEP 1: Select \"As At Month\"'"
+        }
+      },
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[%[This field enables a user to select the end of month relevant to the information sought on valid EOIs. Only ONE ‘as at’ month can be selected at a time.  ](3)]({\"index\":-1,\"color\":\"#2029aa\"})#[The latest month is =[](HVSVJTS).]({\"index\":-1,\"color\":\"#2029aa\"})](inherit)^[%[\n](3)](inherit)^[#[%[For example, a user selects 10/2023 – the data displayed in the dashboard will relate to previous 2 years' valid EOIs in the system at 31 October 2023. This includes EOIs submitted from 1 November 2021 to 31 October 2023.](3)]({\"index\":-1,\"color\":\"#2029aa\"})](inherit)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image",
+      "containerChildId": "HngsCP"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "ABAjc",
+        "qType": "filterpane"
+      },
+      "qMetaDef": {},
+      "qChildListDef": {
+        "qData": {
+          "info": "/qInfo"
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "filterpane"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "gEyURgf",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "=[As At Month]"
+          ],
+          "qFieldLabels": [
+            "=[As At Month]"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": false,
+          "cId": "mnXszG"
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [],
+        "qExpressions": [],
+        "qOtherTotalSpec": {}
+      },
+      "showTitles": true,
+      "title": "As At Month",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "a795a342-5c89-4446-a5ac-8913ff379d9b",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [],
+        "qInterColumnSortOrder": [],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "STEP 2: Select Visa Type and EOI Status",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[Use the filters below to select the Visa Type and EOI Status– these fields will always display in the Results Tab. The Results Tab can display multiple visa types or EOI statuses at one time.]({\"index\":-1,\"color\":\"#2029aa\"})\n](inherit) ",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image",
+      "containerChildId": "dXpys"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "qLjg",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qLabel": "Actions",
+              "qTags": [],
+              "qGrouping": "N",
+              "qDef": "=if(GetSelectedCount([As At Month])<>1,'Please select ONE \"As At Month\" from the list on the Parameters page',\r\nIf(vFiltersCounter > vSelectionsLimit,'You have selected too many fields - please limit your selection to '&vSelectionsLimit&' fields only','Click on NEXT in the top menu to review the Results Table'))",
+              "qNumFormat": {
+                "qType": "U",
+                "qnDec": 10,
+                "qUseThou": 0
+              },
+              "qAccumulate": 0,
+              "qActiveExpression": 0,
+              "qExpressions": [],
+              "autoSort": true,
+              "cId": "PPYF",
+              "numFormatFromTemplate": true
+            },
+            "qSortBy": {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            },
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCond": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qTrendLines": [],
+            "qMiniChartDef": {
+              "qSortBy": {
+                "qExpression": {}
+              },
+              "qOtherTotalSpec": {
+                "qOtherMode": "OTHER_OFF",
+                "qOtherCounted": {},
+                "qOtherLimit": {},
+                "qOtherLimitMode": "OTHER_GT_LIMIT",
+                "qForceBadValueKeeping": true,
+                "qApplyEvenWhenPossiblyWrongResult": true,
+                "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                "qTotalMode": "TOTAL_OFF",
+                "qReferencedExpression": {}
+              },
+              "qMaxNumberPoints": -1,
+              "qAttributeExpressions": []
+            }
+          }
+        ],
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[\n%[**=[](PPYF)**](4)]({\"index\":-1,\"color\":\"#c51a14\"})](center)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "20fb9a6c-da4e-415c-a95b-d56e28fb5169",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [],
+        "qInterColumnSortOrder": [],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": {
+        "qStringExpression": {
+          "qExpr": "='STEP 3: The Results Tab can display up to TWO (2) columns, in addition to Visa Type and EOI Status. '"
+        }
+      },
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[If required, indicate which additional TWO \\(2\\) columns to display in the Results Tab . ]({\"index\":-1,\"color\":\"#2029aa\"})](inherit)^[#[To display a column, click on the ‘Yes’. To de\\-select a column, click on the ‘No’ button]({\"index\":-1,\"color\":\"#2029aa\"})](inherit)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image",
+      "containerChildId": "nhgc"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "bwMu",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qTags": [],
+              "qGrouping": "N",
+              "qDef": "If(vFiltersCounter > vSelectionsLimit,'You have selected too many fields - please limit your selection to '&vSelectionsLimit&' fields only'\r\n,('Additional Columns to be displayed in the Results Table: '\n&if (vShowOccupationGroups='Y','Occupation Groups | ')\n&if (vShowOccupations='Y','Occupations | ')\n&if (vShowPoints='Y','Points | ')\n&if (vShowSubmittedOn='Y','Month Submitted | '))\n&if (vShowPartnerSkillsScore='Y','Partner Skills Points | ')\n&if (vShowEnglishLanguageScore='Y','English Test Score | ')\n&if (vShowAustralianStudy='Y','Australian Study | ')\n&if (vShowRegionalStudy='Y','Regional Study | ')\n&if (vShowSpecialistEducation='Y','Specialist Education | ')\n&if (vShowEOINomState='Y','EOI Nom State | ')\n&if (vShowEduCommLanguageQual='Y','Community Language Qual | ')\n&if (vShowEmpProfessionalYear='Y','Professional Year'))",
+              "qNumFormat": {
+                "qType": "U",
+                "qnDec": 10,
+                "qUseThou": 0
+              },
+              "qAccumulate": 0,
+              "qActiveExpression": 0,
+              "qExpressions": [],
+              "autoSort": true,
+              "cId": "vSVqb",
+              "numFormatFromTemplate": true
+            },
+            "qSortBy": {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            },
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCond": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qTrendLines": [],
+            "qMiniChartDef": {
+              "qSortBy": {
+                "qExpression": {}
+              },
+              "qOtherTotalSpec": {
+                "qOtherMode": "OTHER_OFF",
+                "qOtherCounted": {},
+                "qOtherLimit": {},
+                "qOtherLimitMode": "OTHER_GT_LIMIT",
+                "qForceBadValueKeeping": true,
+                "qApplyEvenWhenPossiblyWrongResult": true,
+                "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                "qTotalMode": "TOTAL_OFF",
+                "qReferencedExpression": {}
+              },
+              "qMaxNumberPoints": -1,
+              "qAttributeExpressions": []
+            }
+          }
+        ],
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "\n=[](vSVqb)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "a8da8f57-ab2f-4cf0-afd4-03112c84f370",
+        "qType": "filterpane"
+      },
+      "qMetaDef": {},
+      "qStateName": "$",
+      "qChildListDef": {
+        "qData": {
+          "info": "/qInfo"
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "filterpane",
+      "containerChildId": "Rsbbm"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "f5ec79f9-ff0b-4a4b-9c62-4113e091fe3f",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qLibraryId": "pueJCb",
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [],
+          "qFieldLabels": [],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": "mYNWhma"
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [],
+        "qExpressions": [],
+        "qOtherTotalSpec": {}
+      },
+      "showTitles": true,
+      "title": "Visa Type",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "075f54fd-a259-4d18-9e00-60e09474cdc5",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "EOI Status"
+          ],
+          "qFieldLabels": [
+            ""
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": "frsyqn"
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [],
+        "qExpressions": [],
+        "qOtherTotalSpec": {}
+      },
+      "showTitles": true,
+      "title": "EOI Status",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "LDNmqk",
+        "qType": "sn-text"
+      },
+      "qExtendsId": "aa773405-7a5b-4bca-8d78-8815f5170617",
+      "qMetaDef": {}
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "d8e3c4e6-6e84-42d2-bf62-82a2bab79d63",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Help and How To's",
+        "description": "This sheet contains some basic help - how to navigate and use Qlik"
+      },
+      "rank": 2.265625,
+      "thumbnail": {
+        "qStaticContentUrlDef": {}
+      },
+      "columns": 24,
+      "rows": 27,
+      "cells": [
+        {
+          "name": "YvjARJ",
+          "type": "text-image",
+          "col": 0,
+          "row": 0,
+          "colspan": 22,
+          "rowspan": 27,
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 91.66666666666666,
+            "height": 100
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      },
+      "gridResolution": "small",
+      "layoutOptions": {
+        "mobileLayout": "LIST",
+        "extendable": true,
+        "sheetMode": "RESPONSIVE"
+      },
+      "height": 225
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "YvjARJ",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [],
+        "qInterColumnSortOrder": [],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[**#[%[SkillSelect Expression of Interest \\(EOI\\) Statistics – Help and How To’s](4)]({\"index\":-1,\"color\":\"#2e74b5\"})**]({\"index\":14,\"color\":\"#545352\"})](inherit)^[#[**#[%[\n](4)]({\"index\":-1,\"color\":\"#2e74b5\"})**]({\"index\":14,\"color\":\"#545352\"})](inherit)^[#[#[~**Help Tips**~]({\"index\":-1,\"color\":\"#2e74b5\"})]({\"index\":14,\"color\":\"#545352\"})](inherit)^[#[#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":14,\"color\":\"#545352\"})#[#[ The dashboard works best via Google Chrome, with a resolution of 1920 x 1080. \n%[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)](5)      You can use keyboard short cuts ‘Ctrl –‘ to zoom out and ‘Ctrl +’ to zoom in, enabling the application sheets to fit your screen. \n%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)      Use the ‘Navigate to Sheet’ in the top right menu to move between pages.\n%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})· **](4)Default fields ‘Visa Type’ and ‘EOI Status’ will automatically be selected. You can select up to two additional fields from Step 3. \n**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** Once you have selected the required fields, click on ‘Next’ in the top right menu to review the Results Table.\n%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})· **](4)Click on the magnifying glass to filter results.\n%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)       To export data, right click anywhere in the table of results and click on 'Export data']({\"index\":15,\"color\":\"#000000\"})^[#[#[**#[%[. . .  . .](1)]({\"index\":1,\"color\":\"#ffffff\"})**]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})#[%[%[**\\- **](4)](3)this will      download a csv file of all the values that meet the filters selected. ]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[**#[%[. . .  . .](1)]({\"index\":1,\"color\":\"#ffffff\"})%[%[\\- ](4)](3)**export to      image and export to pdf only captures what is on screen and may not      include all the rows of data meeting the selected filters. ]({\"index\":15,\"color\":\"#000000\"})](inherit)^[^[#[%[#[**#[%[. . .  . .](1)]({\"index\":1,\"color\":\"#ffffff\"})**]({\"index\":15,\"color\":\"#000000\"})\\- ](4)once you have      downloaded the data in csv format, you can open it in Excel or other      database formats. You will then be able to filter the data to suit your      needs. ]({\"index\":15,\"color\":\"#000000\"})](inherit)](inherit)^[#[\n]({\"index\":-1,\"color\":\"#2e74b5\"})](inherit)^[#[~**Performance Considerations**~]({\"index\":-1,\"color\":\"#2e74b5\"})](inherit)^[#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})      Selecting some fields may result in slow performance due to the amount of data being returned. \n](inherit)^[#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})· **](4)]({\"index\":15,\"color\":\"#000000\"})Please be patient, but if the dashboard doesn’t return results in approximately 60 seconds, refresh \\(F5\\) and try again. On refresh, you will be taken back to the Dashboard Overview sheet and will need to enter the criteria again. ](inherit)^[\n](inherit)#[**~Field Glossary~**]({\"index\":6,\"color\":\"#4477aa\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[       **As at month****–** A list of snapshots available for Expression of Interest \\(EOI\\) records in SkillSelect. The snapshot is taken as at the last day of the month. Data will be available for the month prior to the last.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[       **Month Submitted– **the month the EOI was last submitted in SkillSelect.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[       **Occupation Groups – **The Australian and New Zealand Standard Classification of Occupations \\(ANZSCO\\) unit group. The unit group is denoted by a 4\\-digit code and description.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[       **Occupations– **The occupation is denoted by a 6\\-digit code and description. Occupation is the most detailed level of classification. Invitations are issued via SkillSelect at the 6\\-digit code.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Visa Type – **The visa subclass/es selected within the EOI.  Subclasses available to select in SkillSelect EOIs are:]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\- ](4)**132SBH \\- Business Talent \\- Significant Business History]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\- ](4)**132VCE \\- Business Talent \\- Venture Capital Entrepreneur]({\"index\":15,\"color\":\"#000000\"})\n#[%[#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)**]({\"index\":15,\"color\":\"#000000\"})](3) 188BI \\- Business Innovation and Investment \\- Business Innovation]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 188EV \\- Business Innovation and Investment \\- Entrepreneur]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 188INV \\- Business Innovation and Investment \\- Investor]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 188PIV \\- Business Innovation and Investment \\- Premium Investor]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 188SIG \\- Business Innovation and Investment \\- Significant Investor]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 189PTS \\- Skilled Independent \\- Points Tested ]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 190SAS \\- Skilled Nominated \\- Skilled Australian Sponsored]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 489FAM \\- Skilled Regional \\- Family Sponsored]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 489STN \\- Skilled Regional \\- State or Territory Nominated]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 491FSR \\- Skilled Work Regional Family Sponsored \\- Family Sponsored]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** 491SNR \\- Skilled Work Regional \\- State or Territory Nominated ]({\"index\":15,\"color\":\"#000000\"})\n_#[\\*\\*Note: subclass 489 was decommissioned in November 2019.  ]({\"index\":15,\"color\":\"#000000\"})_\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **EOI Status **– an EOI has a status applied, the following statuses are available in this dashboard:]({\"index\":15,\"color\":\"#000000\"})\n#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** **Submitted**– an EOI that meets all requirements for all selected visa subclasses and has all fields completed can be submitted. Once submitted, points are attributed to the EOI based on the information provided. Submitted EOIs are eligible for selection in an invitation round, by a State and Territory government agency or Austrade, depending on the visa subclass\\(es\\) selected. ]({\"index\":15,\"color\":\"#000000\"})\n^[#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** **Hold**– an intending migrant can suspend their EOI. Suspending an EOI means the EOI is not visible to State and Territory government agencies or Austrade and cannot be invited in an invitation round. ]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** **Invited**– an invitation to apply for a visa has been issued. ]({\"index\":15,\"color\":\"#000000\"})\n](inherit)#[**#[%[. . . . . ](1)]({\"index\":1,\"color\":\"#ffffff\"})%[\\-](4)** **Lodged**– a visa application has been lodged using an invitation to apply for a visa. ]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Points – **The total points allocated, based on the information entered into an EOI.  For reporting of ‘Invited’ and ‘Lodged’ status, the point score may not be a reflection of the score an EOI was invited against.  This is because SkillSelect allows the visa score to change whilst in invited status.  Clients are notified when there is a change to their EOI points.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **English Test Score – **Points allocatedto the intending migrant’s English Test score.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Australian Study – **The intending migrant has claimed they meet the Australian study requirement.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Regional Study – **The intending migrant has claimed they meet the requirement for having studied in regional Australia.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})· **](4)]({\"index\":15,\"color\":\"#000000\"})#[**Community Language Qual – **The intending migrant has claimed they meet the requirement for holding a recognised qualification in a credentialed community language.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Specialist Education – **The intending migrant has claimed they meet the requirement of holding a Masters degree by research or a Doctorate degree from an Australian educational institution.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Professional Year** **– **The intending migrant has claimed they meet the requirement for having completed a professional year in Australia.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Nominated State **– The State or Territory the intending migrant wishes to be nominated by.]({\"index\":15,\"color\":\"#000000\"})\n#[%[**#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})·**](4)]({\"index\":15,\"color\":\"#000000\"})#[      **Partner Skills Score **– Points allocated to the partner qualification category.]({\"index\":15,\"color\":\"#000000\"})]({\"index\":14,\"color\":\"#545352\"})\n](inherit)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "ef6d431d-5689-4883-a3a8-860c7a258923",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Dashboard Overview",
+        "description": ""
+      },
+      "rank": null,
+      "thumbnail": {
+        "qStaticContentUrlDef": {}
+      },
+      "columns": 36,
+      "rows": 18,
+      "cells": [
+        {
+          "name": "vjjxB",
+          "type": "text-image",
+          "col": 26,
+          "row": 0,
+          "colspan": 10,
+          "rowspan": 9,
+          "bounds": {
+            "y": 0,
+            "x": 72.22222222222221,
+            "width": 27.77777777777778,
+            "height": 50
+          }
+        },
+        {
+          "name": "pdVmjd",
+          "type": "text-image",
+          "col": 0,
+          "row": 17,
+          "colspan": 3,
+          "rowspan": 1,
+          "bounds": {
+            "y": 94.44444444444444,
+            "x": 0,
+            "width": 8.333333333333332,
+            "height": 5.555555555555555
+          }
+        },
+        {
+          "name": "WpdPJ",
+          "type": "text-image",
+          "col": 0,
+          "row": 2,
+          "colspan": 22,
+          "rowspan": 15,
+          "bounds": {
+            "y": 11.11111111111111,
+            "x": 0,
+            "width": 61.111111111111114,
+            "height": 83.33333333333334
+          }
+        },
+        {
+          "name": "UmrNjw",
+          "type": "sn-text",
+          "col": 0,
+          "row": 0,
+          "colspan": 26,
+          "rowspan": 2,
+          "bounds": {
+            "y": 0,
+            "x": 0,
+            "width": 72.22222222222221,
+            "height": 11.11111111111111
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      },
+      "gridResolution": "large",
+      "gridMode": "edit"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "vjjxB",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [],
+        "qInterColumnSortOrder": [],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[\n](inherit)",
+      "images": [],
+      "background": {
+        "isUsed": true,
+        "size": "auto",
+        "position": "bottomLeft",
+        "url": {
+          "qStaticContentUrlDef": {
+            "qUrl": "/appcontent/aaac76b5-ad30-477e-9ca0-472f8ab57fc8/SkillSelectEOIsLogo.png"
+          }
+        }
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "pdVmjd",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [],
+        "qInterColumnSortOrder": [],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "![TPQctT](/content/Employment\\_Content/PoweredByQlik\\-sml.png)",
+      "images": [
+        {
+          "id": "TPQctT",
+          "url": {
+            "qStaticContentUrlDef": {
+              "qUrl": "/appcontent/aaac76b5-ad30-477e-9ca0-472f8ab57fc8/PoweredByQlik-sml.png"
+            }
+          }
+        }
+      ],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "WpdPJ",
+        "qType": "text-image"
+      },
+      "qMetaDef": {},
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qLabel": "EOI Max Data",
+              "qTags": [],
+              "qGrouping": "N",
+              "qDef": "Date('$(vDataMaxDate)')",
+              "qNumFormat": {
+                "qType": "U",
+                "qnDec": 10,
+                "qUseThou": 0
+              },
+              "qAccumulate": 0,
+              "qActiveExpression": 0,
+              "qExpressions": [],
+              "autoSort": true,
+              "cId": "SDswKYA",
+              "numFormatFromTemplate": true
+            },
+            "qSortBy": {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            },
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCond": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qTrendLines": [],
+            "qMiniChartDef": {
+              "qSortBy": {
+                "qExpression": {}
+              },
+              "qOtherTotalSpec": {
+                "qOtherMode": "OTHER_OFF",
+                "qOtherCounted": {},
+                "qOtherLimit": {},
+                "qOtherLimitMode": "OTHER_GT_LIMIT",
+                "qForceBadValueKeeping": true,
+                "qApplyEvenWhenPossiblyWrongResult": true,
+                "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                "qTotalMode": "TOTAL_OFF",
+                "qReferencedExpression": {}
+              },
+              "qMaxNumberPoints": -1,
+              "qAttributeExpressions": []
+            }
+          },
+          {
+            "qDef": {
+              "qTags": [],
+              "qGrouping": "N",
+              "qDef": "=reloadtime()",
+              "qNumFormat": {
+                "qType": "U",
+                "qnDec": 10,
+                "qUseThou": 0
+              },
+              "qAccumulate": 0,
+              "qActiveExpression": 0,
+              "qExpressions": [],
+              "autoSort": true,
+              "cId": "AfgQ",
+              "numFormatFromTemplate": true
+            },
+            "qSortBy": {
+              "qSortByNumeric": -1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            },
+            "qAttributeExpressions": [],
+            "qAttributeDimensions": [],
+            "qCalcCond": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qTrendLines": [],
+            "qMiniChartDef": {
+              "qSortBy": {
+                "qExpression": {}
+              },
+              "qOtherTotalSpec": {
+                "qOtherMode": "OTHER_OFF",
+                "qOtherCounted": {},
+                "qOtherLimit": {},
+                "qOtherLimitMode": "OTHER_GT_LIMIT",
+                "qForceBadValueKeeping": true,
+                "qApplyEvenWhenPossiblyWrongResult": true,
+                "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                "qTotalMode": "TOTAL_OFF",
+                "qReferencedExpression": {}
+              },
+              "qMaxNumberPoints": -1,
+              "qAttributeExpressions": []
+            }
+          }
+        ],
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [],
+        "qReductionMode": "N",
+        "qMode": "S",
+        "qPseudoDimPos": -1,
+        "qNoOfLeftDims": -1,
+        "qMaxStackedCells": 5000,
+        "qCalcCond": {},
+        "qTitle": {},
+        "qCalcCondition": {
+          "qCond": {},
+          "qMsg": {}
+        },
+        "qColumnOrder": [],
+        "qExpansionState": [],
+        "qDynamicScript": [],
+        "qLayoutExclude": {
+          "qHyperCubeDef": {
+            "qDimensions": [],
+            "qMeasures": [],
+            "qInterColumnSortOrder": [],
+            "qInitialDataFetch": [],
+            "qReductionMode": "N",
+            "qMode": "S",
+            "qPseudoDimPos": -1,
+            "qNoOfLeftDims": -1,
+            "qMaxStackedCells": 5000,
+            "qCalcCond": {},
+            "qTitle": {},
+            "qCalcCondition": {
+              "qCond": {},
+              "qMsg": {}
+            },
+            "qColumnOrder": [],
+            "qExpansionState": [],
+            "qDynamicScript": []
+          }
+        }
+      },
+      "showTitles": false,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "responsive": "all",
+      "markdown": "^[#[%[This Dashboard was developed to work best in Chrome, with a resolution of 1920 x 1080.  Other compatible browsers include Safari, Edge and FireFox; IE is not supported and may result in rendering issues.](4)]({\"index\":10,\"color\":\"#f93f17\"})](inherit)^[#[#[%[\n](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})](inherit)^[%[#[%[**SkillSelect Expression of Interest \\(EOI\\) statistics.**](4)]({\"index\":6,\"color\":\"#4477aa\"})](4)](inherit)^[#[#[%[\n](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[#[%[You can use keyboard shortcuts ‘Ctrl –‘ to zoom out and ‘Ctrl +’ to zoom in to fit sheets to your screen.](4)]({\"index\":15,\"color\":\"#000000\"})]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[\n]({\"index\":15,\"color\":\"#000000\"})](inherit)^[^[#[%[SkillSelect is an online system administered by the Department of Home Affairs.  ](4)]({\"index\":15,\"color\":\"#000000\"})%[#[Skilled workers or business people from overseas can submit an EOI in SkillSelect ]({\"index\":15,\"color\":\"#000000\"})#[if they are ]({\"index\":15,\"color\":\"#000000\"})](4)#[%[interested in migrating to Australia.](4)]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[\n]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[%[The dashboard contains statistics from information entered into an EOI. Users can select fields in the ‘Fields Selections’ screen and export data into an Excel spreadsheet.\n \nResults returned in the dashboard are a snapshot of SkillSelect data for the selected month and are taken as at the last day of the month.\n \nPlease note:](4)]({\"index\":15,\"color\":\"#000000\"})#[%[\n…](2)]({\"index\":1,\"color\":\"#ffffff\"})%[#[**·** ]({\"index\":15,\"color\":\"#000000\"})#[%[      Counts which are less than 20 are shown as ‘&lt;20’.\n](4)]({\"index\":15,\"color\":\"#000000\"})#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})#[%[**·** ](5)]({\"index\":15,\"color\":\"#000000\"})](5)#[%[The counts are of EOIs and not necessarily individuals, as a person may enter multiple EOIs. ](4)]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[^[%[#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})#[%[**·** ](5)]({\"index\":15,\"color\":\"#000000\"})Statistics accessible via the SkillSelect Dashboard are a snapshot of data captured from the SkillSelect System as at a point in time.  Updates on the SkillSelect System will not be reflected in the SkillSelect Dashboard until the next month’s release.  The SkillSelect Dashboard is intended to give insight to overall summaries of the SkillSelect dataset, and not a live real\\-time reporting capability.](4)](inherit)^[%[#[%[…](1)]({\"index\":1,\"color\":\"#ffffff\"})#[%[**·** ](5)]({\"index\":15,\"color\":\"#000000\"})The SkillSelect System is a live database and statistics will vary due to changes that can occur within an EOI.  Changes include but are not limited to;  EOI status, point score and visa subclass.](4)](inherit)\n]({\"index\":15,\"color\":\"#000000\"})](inherit)](inherit)^[#[%[\n](4)]({\"index\":15,\"color\":\"#000000\"})](inherit)^[#[\n]({\"index\":15,\"color\":\"#000000\"})](inherit)^[^[**~%[Currency of Data:](2)~**](inherit)^[#[%[Data Last Loaded into Dashboard: =[](AfgQ)](1)]({\"index\":-1,\"color\":\"#29518b\"})](inherit)^[#[%[EOI Data Current To: =[](SDswKYA)](1)]({\"index\":-1,\"color\":\"#2a9fc6\"})](inherit)^[\n](inherit)](inherit)",
+      "images": [],
+      "background": {
+        "isUsed": false,
+        "size": "auto",
+        "position": "topLeft",
+        "url": {}
+      },
+      "visualization": "text-image"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "UmrNjw",
+        "qType": "sn-text"
+      },
+      "qExtendsId": "aa773405-7a5b-4bca-8d78-8815f5170617",
+      "qMetaDef": {}
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "33903baf-40f0-4368-bdd3-32055e8fbfed",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "Nominated State"
+          ],
+          "qFieldLabels": [
+            "Nominated_State"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "Nominated_State",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "355ad553-13e3-4abd-a3d0-57ecd45b866d",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "Occupation Group"
+          ],
+          "qFieldLabels": [
+            "Nominated Occupation Group"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "Nominated Occupation Group",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "385f0d73-731b-4231-a758-62add3d258dd",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "%MonthSubmittedNum"
+          ],
+          "qFieldLabels": [
+            "MonthSubmittedNum"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "MonthSubmittedNum",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "682ef3b8-31ee-4824-9abb-76e6113fdd57",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "Month Submitted"
+          ],
+          "qFieldLabels": [
+            "Month End Submitted"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "Month End Submitted",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "88d47b87-ada7-4f1a-86ff-d43952e022fb",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "Score"
+          ],
+          "qFieldLabels": [
+            "SubClassScore"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "SubClassScore",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "b3e2f31c-00d6-42c9-a897-6f970c3e8243",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "EOI Status"
+          ],
+          "qFieldLabels": [
+            "Status_STS"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "Status_STS",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "c9bda85a-2e4c-4e79-9e9e-62b71f045125",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "Occupation"
+          ],
+          "qFieldLabels": [
+            "Nominated Occupation"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "Nominated Occupation",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "dcd07913-9a28-42ee-9742-25703be35efb",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qStateName": "$",
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "=[EOI Status]"
+          ],
+          "qFieldLabels": [
+            "=[Status_STS]"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "e6ffa71d-e3e0-4cee-8b65-9270b53624d2",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "MonthEndSubmitted"
+          ],
+          "qFieldLabels": [
+            "MonthSubmitted"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "MonthSubmitted",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "f3a87801-0297-42ae-9eb2-3c27de65b6bd",
+        "qType": "listbox"
+      },
+      "qMetaDef": {},
+      "qListObjectDef": {
+        "qDef": {
+          "qGrouping": "N",
+          "qFieldDefs": [
+            "%VisaSubClassID"
+          ],
+          "qFieldLabels": [
+            "VisaSubClassID"
+          ],
+          "qSortCriterias": [
+            {
+              "qSortByState": 1,
+              "qSortByNumeric": 1,
+              "qSortByAscii": 1,
+              "qSortByLoadOrder": 1,
+              "qExpression": {}
+            }
+          ],
+          "qNumberPresentations": [],
+          "qActiveField": 0,
+          "autoSort": true,
+          "cId": ""
+        },
+        "qFrequencyMode": "N",
+        "qShowAlternatives": true,
+        "qInitialDataFetch": [
+          {
+            "qLeft": 0,
+            "qTop": 0,
+            "qWidth": 0,
+            "qHeight": 0
+          }
+        ],
+        "qExpressions": []
+      },
+      "showTitles": true,
+      "title": "VisaSubClassID",
+      "subtitle": "",
+      "footnote": "",
+      "showDetails": false,
+      "visualization": "listbox"
+    }
+  }
+]

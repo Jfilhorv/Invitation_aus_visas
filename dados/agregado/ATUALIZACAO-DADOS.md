@@ -10,10 +10,10 @@ Não existe um calendário nacional único. Cada fonte deve ser monitorada separ
 |---|---|---|---|
 | Home Affairs — SkillSelect | Última rodada publicada em **15 de outubro de 2026**; nenhuma próxima data oficial registrada nesta atualização. | Periódica durante o program year | Total de EOIs, tie-break, ocupações e scores mínimos publicados |
 | Home Affairs — allocations | Quando forem divulgadas ou revisadas as alocações do program year | Normalmente por program year, com possíveis revisões | Alocações 190 e 491 por estado e território |
-| ACT | Próximas semanas provisórias: **25 Jan, 22 Mar e 24 May 2027** | Rodadas regulares quando o programa está ativo | Matrix scores, rankings e resultados por unit group |
-| WA | Rodadas mensais previstas; última publicada em **14 Oct 2026** | Verificar a página do SNMP e novos PDFs de rounds | Last invited EOI, critérios por ocupação e totais 190/491 |
-| SA | Sem calendário fixo garantido | Verificar o índice oficial de “Invitations issued” | Convites 190/491 por sub-major group ANZSCO |
-| TAS | Última rodada publicada em **29 Oct 2026** | Página corrente é sobrescrita regularmente | Convites, score ROI mínimo, fila e vagas por subclass |
+| ACT | Última rodada **30 Nov 2026**; próxima **14 Dec 2026**, somente 190, provisória | Rodadas regulares quando o programa está ativo | Matrix scores, rankings e resultados por unit group |
+| WA | Última rodada **1 Dec 2026**, confirmada na página SNMP; PDF identifica December 2026 | Verificar a página do SNMP e novos PDFs de rounds | Last invited EOI, critérios por ocupação e totais 190/491 |
+| SA | Publicação **7 Dec 2026**, referente ao mês December 2026; próxima indicada para início de 2027 | Verificar o índice oficial de “Invitations issued” | Convites 190/491 por sub-major group ANZSCO |
+| TAS | Fora do escopo da Home, por decisão do usuário; download direto retornou HTTP 403 em 12 Dec 2026 | Página corrente é sobrescrita regularmente | Não inserir filtros nem registros ocupacionais fictícios |
 | NSW, VIC, QLD e NT | Conforme cada governo publicar | Revisão periódica das páginas oficiais | Totais, allocations, regras e eventual surgimento de detalhe ocupacional |
 
 “Sem nova publicação” não significa que não houve convites. Significa apenas que não existe um novo resultado oficial compatível com o modelo do projeto.
@@ -41,7 +41,7 @@ O extrator também confronta automaticamente:
 | ACT | Data da Canberra Matrix round e todos os PDFs anuais de rankings ligados na biblioteca |
 | WA | Último mês dos totais, último PDF ocupacional, todos os PDFs ligados na página corrente e meses históricos com total sem fonte ocupacional |
 | SA | Todos os artigos `invitations-issued` ligados pelo índice oficial versus o manifesto |
-| TAS | Data da rodada ROI na página corrente versus data mais recente extraída |
+| TAS | Fora do dataset da Home; eventual consulta separada, sem reinserção automática |
 | NSW, VIC, QLD e NT | Integridade e conteúdo mínimo dos snapshots oficiais monitorados; detalhe ocupacional permanece `NOT_PUBLISHED` enquanto não surgir uma tabela oficial |
 | Todas | Existência local e SHA-256 de cada fonte marcada como válida no manifesto |
 

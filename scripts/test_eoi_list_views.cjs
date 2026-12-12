@@ -1,0 +1,41 @@
+const {chromium}=require('C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true}),page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8000/eoi.html');
+ await page.waitForSelector('.submitted-stock');
+ for(const field of ['submitted','invited']){
+   await page.locator(`[data-list-sort=${field}]`).click();
+   const values=await page.locator('.'+field+'-stock').allTextContents();
+   const exact=values.filter(x=>/^\d[\d,]*$/.test(x)).map(x=>Number(x.replaceAll(',','')));
+   assert.deepEqual(exact,[...exact].sort((a,b)=>b-a));
+   await page.locator(`[data-list-sort=${field}]`).click();
+   const asc=await page.locator('.'+field+'-stock').allTextContents();
+   const nums=asc.filter(x=>/^\d[\d,]*$/.test(x)).map(x=>Number(x.replaceAll(',','')));
+   assert.deepEqual(nums,[...nums].sort((a,b)=>a-b));
+ }
+ await page.locator('#search').fill('331212');
+ await page.waitForFunction(()=>document.querySelector('#occupationTitle').textContent==='Carpenter');
+ assert.equal(await page.locator('.submitted-stock').innerText(),'795');
+ assert.equal(await page.locator('.invited-stock').innerText(),'635');
+ assert.match(await page.locator('.submitted-stock').getAttribute('title'),/Net change: \+133/);
+ await page.locator('.invited-stock').focus();
+ await page.waitForFunction(()=>document.querySelector('#tooltip').textContent.includes('321'));
+ assert.equal(await page.locator('[data-view=pointshistory]').count(),0);
+ await page.locator('[data-view=visas]').click();
+ await page.waitForSelector('[aria-label="Five EOI status stocks per visa"]');
+ assert.equal(await page.locator('#detailTable tbody tr').count(),20);
+ const first=page.locator('#plot rect.mark').first();await first.focus();
+ assert.match(await page.locator('#tooltip').innerText(),/SUBMITTED/);
+ const before=await page.locator('.submitted-stock').innerText();
+ await page.locator('#snapshot').selectOption('all');
+ await page.waitForFunction(()=>document.querySelector('#kDateNote').textContent.includes('All time'));
+ assert.equal(await page.locator('.submitted-stock').innerText(),before);
+ await page.locator('[data-view=statuses]').click();await page.waitForSelector('.scrap-alltime');
+ await page.setViewportSize({width:390,height:844});
+ await page.locator('[data-view=visas]').click();await page.waitForSelector('[aria-label="Five EOI status stocks per visa"]');
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);console.log('PASS: sorting, Submitted/Invited tooltips, compact Points history, 5 statuses per visa, All time latest stocks, mobile overflow');
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

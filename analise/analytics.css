@@ -1,4 +1,5 @@
 :root{--pink:#e23084;--pink-soft:#f7a8cc;--teal:#08b9aa;--teal-dark:#087e77}
+.top .shortcut-nav{width:auto}
 html{scroll-behavior:smooth}body{min-height:100vh}
 .top{position:sticky;top:var(--bt-sp-1);z-index:30;display:flex;align-items:center;justify-content:space-between;gap:var(--bt-sp-15);width:calc(100vw - (2 * var(--bt-inset-page)));min-height:58px;margin:var(--bt-sp-1) var(--bt-inset-page) 0;padding:0 2px;background:color-mix(in srgb,var(--bt-paper) 91%,transparent);backdrop-filter:blur(16px)}
 .brand-lockup{display:flex;align-items:center;gap:15px;min-width:0;overflow:visible;color:inherit;text-decoration:none;perspective:850px}

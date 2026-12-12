@@ -1,0 +1,282 @@
+{
+  "official_source": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+  "extraction_date_perth": "2026-12-03",
+  "status": "VALIDATION_ONLY_NOT_MERGED",
+  "grain": "Distinct EOI count per selected snapshot and dimension combination, not individuals and not invitation events.",
+  "public_measure": "Count EOIs (masked); never Count EOIs (No Mask)",
+  "snapshot_labels": [
+    "12/2024",
+    "01/2025",
+    "02/2025",
+    "03/2025",
+    "04/2025",
+    "05/2025",
+    "06/2025",
+    "07/2025",
+    "08/2025",
+    "09/2025",
+    "10/2025",
+    "11/2025",
+    "12/2025",
+    "01/2026",
+    "02/2026",
+    "03/2026",
+    "04/2026",
+    "05/2026",
+    "06/2026",
+    "07/2026",
+    "08/2026",
+    "09/2026",
+    "10/2026",
+    "11/2026"
+  ],
+  "latest_snapshot_label": "2026-11-30",
+  "latest_effective_data_cutoff": "2026-11-24",
+  "official_notice": "Final dashboard data update announced for 2 December 2026, containing data only through 24 November 2026. Confirmed in official-notices.json.",
+  "submission_month_min": "2017-08",
+  "submission_month_max": "2026-11",
+  "submission_month_count": 83,
+  "submission_month_warning": "EOI last-submission cohort; not date of invitation. Month-end labels do not prove full month coverage.",
+  "fields": [
+    {
+      "name": "Regional Study",
+      "distinct_values_global": 3
+    },
+    {
+      "name": "Comm Language Qual",
+      "distinct_values_global": 3
+    },
+    {
+      "name": "Specialist Education",
+      "distinct_values_global": 3
+    },
+    {
+      "name": "Occupation",
+      "distinct_values_global": 495
+    },
+    {
+      "name": "Occupation Group",
+      "distinct_values_global": 206
+    },
+    {
+      "name": "Professional Year",
+      "distinct_values_global": 3
+    },
+    {
+      "name": "EOI Status",
+      "distinct_values_global": 5
+    },
+    {
+      "name": "Month Submitted",
+      "distinct_values_global": 83
+    },
+    {
+      "name": "Visa Type",
+      "distinct_values_global": 9
+    },
+    {
+      "name": "Score",
+      "distinct_values_global": 32
+    },
+    {
+      "name": "Nominated State",
+      "distinct_values_global": 11
+    },
+    {
+      "name": "Nominated State Type",
+      "distinct_values_global": 2
+    },
+    {
+      "name": "PartnerSkills Score",
+      "distinct_values_global": 4
+    },
+    {
+      "name": "English Test Score",
+      "distinct_values_global": 5
+    },
+    {
+      "name": "Australian Study Flag",
+      "distinct_values_global": 3
+    },
+    {
+      "name": "As At Month",
+      "distinct_values_global": 24
+    }
+  ],
+  "field_value_domains": {
+    "Visa Type": [
+      "132SBH Significant Business History",
+      "188BI Business Innovation",
+      "188EV Entrepreneur",
+      "188INV Investor",
+      "188SIG Significant Investor",
+      "189PTS Points-Tested Stream",
+      "190SAS Skilled Australian Sponsored",
+      "491FSR Family Sponsored - Regional",
+      "491SNR State or Territory Nominated - Regional"
+    ],
+    "EOI Status": [
+      "CLOSED",
+      "HOLD",
+      "INVITED",
+      "LODGED",
+      "SUBMITTED"
+    ],
+    "Nominated State": [
+      "ACT",
+      "ANY",
+      "AUSTRADE",
+      "N/A",
+      "NSW",
+      "NT",
+      "QLD",
+      "SA",
+      "TAS",
+      "VIC",
+      "WA"
+    ],
+    "Score": [
+      "N/A",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55",
+      "60",
+      "65",
+      "70",
+      "75",
+      "80",
+      "85",
+      "90",
+      "95",
+      "100",
+      "105",
+      "110",
+      "115",
+      "120",
+      "125",
+      "130",
+      "135",
+      "140",
+      "145",
+      "155",
+      "170",
+      "180"
+    ]
+  },
+  "absent_dimensions": [
+    "onshore/offshore residence",
+    "WA stream",
+    "invitation date",
+    "invitation round identifier",
+    "occupation-specific invitation flow per round"
+  ],
+  "occupation_version": "ANZSCO codes present; edition not explicitly identified in the captured app glossary. Crosswalk required before production join.",
+  "sampling": {
+    "national_snapshots": 24,
+    "national_rows": 635,
+    "occupation_sample_rows": 4806,
+    "sample_months": [
+      "2026-10",
+      "2026-11"
+    ],
+    "codes": [
+      "331212",
+      "254412",
+      "233211"
+    ],
+    "views": [
+      "Occupation + Score",
+      "Occupation + Nominated State",
+      "Occupation + Month Submitted"
+    ]
+  },
+  "join_policy": "Keep a separate snapshot fact. Join occupation and visa dimensions after code-version validation. Do not join fact-to-fact at row level; do not distribute state totals across occupations.",
+  "aggregation_constraints": [
+    "Counts use distinct EOIs, not unique people.",
+    "Do not sum snapshots.",
+    "Do not sum state or visa slices without checking overlapping EOI membership. ANY is not a total to distribute.",
+    "Keep <20 as suppressed; no replacement with zero or midpoint.",
+    "Snapshot differences are net stock movements, not invitation flows.",
+    "Point, state and submission-cohort views are separate marginal exports. Do not join them to invent state-by-score-by-age cells."
+  ],
+  "validation_checks": {
+    "duplicate_export_keys": 0,
+    "malformed_rows": 0,
+    "invalid_counts": 0,
+    "october_equals_november": false,
+    "sample_codes_found_in_existing_dataset": {
+      "331212": true,
+      "254412": true,
+      "233211": true
+    }
+  },
+  "archived_files": [
+    {
+      "file": "app-layout.json",
+      "bytes": 3727,
+      "sha256": "f1568d4eb7f083481d517cb7bd5d8c6cc26b987a2c7be43aa05b8e5728681963"
+    },
+    {
+      "file": "field-values.json",
+      "bytes": 52108,
+      "sha256": "dd7a4a3475ac54c1ac049edd9ce43cf9786d90565c456405cea87c221165aa0b"
+    },
+    {
+      "file": "fields.json",
+      "bytes": 2838,
+      "sha256": "cbf04055b36743961b810a2e2badad93ebe2fad9131e52f95a6f229d5f07cea0"
+    },
+    {
+      "file": "library-definitions.json",
+      "bytes": 11369,
+      "sha256": "48beaba1e43971ef69ca3889aa4d5a392e117c29cee18be29f14500cb17af56f"
+    },
+    {
+      "file": "national-snapshots.csv",
+      "bytes": 52277,
+      "sha256": "c9bd3aec704ab0bb5d61b144595a130607c9f5f2a02eb8837f38c895b6d043e9"
+    },
+    {
+      "file": "object-infos.json",
+      "bytes": 7136,
+      "sha256": "4d311520887b29563e83b8e378f726c81ada72234598a75ed1889bbd6fee5ea9"
+    },
+    {
+      "file": "objects.json",
+      "bytes": 104948,
+      "sha256": "391164ea942d617ea591eede524daa7c5b3bc91c4dfef00b3d93ca30500cc5f2"
+    },
+    {
+      "file": "official-masked-exports.json",
+      "bytes": 835278,
+      "sha256": "603921e3995a68148eece95a803b48bb077c682e2180da71a8162eb72ff9acd0"
+    },
+    {
+      "file": "official-notices.json",
+      "bytes": 14331,
+      "sha256": "e08d7474ef7f087201c72447e973fe77ab06085105b9de7c0ce233765cb148f4"
+    },
+    {
+      "file": "official-page.html",
+      "bytes": 4281,
+      "sha256": "e43de5a3ae57cac88c947deb7218edc1321c903d46be81c756e9ec0c8bd4e7e8"
+    },
+    {
+      "file": "official-page.js",
+      "bytes": 7236,
+      "sha256": "3607aa1a8b42ea7f23acf1b689fdd4870b3c40630ac0c3da60498616f3dac54f"
+    },
+    {
+      "file": "sample-three-occupations.csv",
+      "bytes": 593901,
+      "sha256": "cc2b2d773e29887b6ba56f027ee63c494aef92ce2124f5d5b5c242995f3a0d77"
+    }
+  ]
+}

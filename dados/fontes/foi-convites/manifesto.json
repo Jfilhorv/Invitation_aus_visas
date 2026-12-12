@@ -1,0 +1,93 @@
+[
+  {
+    "id": "FA26-06-00473",
+    "url": "https://www.homeaffairs.gov.au/foi/files/2026/fa-260600473-document-released.PDF",
+    "file": "fa-260600473.pdf",
+    "role": "validated_partial_actual_results",
+    "scope": "4 June 2026 subclass 189 actual results; occupation, score and residence tables are separate marginals",
+    "included_pages": {
+      "occupation_counts": [
+        265,
+        272
+      ],
+      "point_counts": [
+        19
+      ],
+      "residence_counts": [
+        18
+      ]
+    },
+    "excluded": "Simulation/projection tables (including Document 10); expired invitation lists (Document 3.1 after page 22); redacted cells",
+    "caveats": [
+      "Visible occupation rows are incomplete because of redactions.",
+      "Do not join residence, points and occupation marginals into an invented cross-tab.",
+      "The independently announced round total is 10,000; visible breakdowns do not sum to that total.",
+      "Historical tiers are retained as published metadata, not asserted as current policy."
+    ],
+    "path": "dados/fontes/foi-convites/fa-260600473.pdf",
+    "sha256": "ac7858fc32d41a2c5cb66ae270a827809bd825bcbd4dd393fc0db4387b3fef6e",
+    "bytes": 46419821,
+    "pages": 311,
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "FA20-01-00560",
+    "url": "https://www.homeaffairs.gov.au/foi/files/2020/fa-200100560-document-released.PDF",
+    "file": "fa-200100560.pdf",
+    "role": "validated_historical_invitation_rows",
+    "scope": "491 state-nominated invitations, 16 Nov 2019–19 Feb 2020, published state/occupation/date/score/English",
+    "included_pages": {
+      "historical_event_rows": [
+        1,
+        7
+      ]
+    },
+    "excluded": "No inferred records for occupations/states absent from the publication",
+    "caveats": [
+      "Counts are EOIs/invitation records, not necessarily unique individuals.",
+      "The Department states that SkillSelect figures are sourced outside the Department and may change.",
+      "NULL English proficiency remains null.",
+      "No EOI identifier is published; identical anonymous rows may be different invitations and are not deduplicated.",
+      "Historical coverage only; this is not evidence of 2026 nomination rules."
+    ],
+    "path": "dados/fontes/foi-convites/fa-200100560.pdf",
+    "sha256": "0466b308a30bc2b1a20831a156e133dc409188bb9e2994aee9f32ddb9bca8494",
+    "bytes": 967362,
+    "pages": 7,
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "FA24-11-00383",
+    "url": "https://www.homeaffairs.gov.au/foi/files/2025/fa-241100383-document-released.PDF",
+    "file": "fa-241100383.pdf",
+    "role": "candidate_not_merged",
+    "scope": "Documents relating to 7 November 2024 invitation round",
+    "included_pages": {},
+    "excluded": "Count tables await explicit simulation-versus-production verification.",
+    "caveats": [
+      "Downloaded for review; no numbers from this source are promoted to validated invitation facts."
+    ],
+    "path": "dados/fontes/foi-convites/fa-241100383.pdf",
+    "sha256": "716d023fd40185198868f98d5a3f885b96564215cb619a3f34632aeeb3864145",
+    "bytes": 2893489,
+    "pages": 33,
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "FA25-11-01010-part1",
+    "url": "https://www.homeaffairs.gov.au/foi/files/2026/fa-251101010-document-released-part-1.PDF",
+    "file": "fa-251101010-part1.pdf",
+    "role": "candidate_not_merged",
+    "scope": "Planning and implementation of 13 November 2025 selection rounds",
+    "included_pages": {},
+    "excluded": "Planning/simulation counts are not actual invitation volumes. No facts extracted yet.",
+    "caveats": [
+      "Contains historical occupational tiers and planning material; not a continuous issued-invitation dataset."
+    ],
+    "path": "dados/fontes/foi-convites/fa-251101010-part1.pdf",
+    "sha256": "7d66ec2851e6231a287ba531ea067bc9429ae9795f6d96fdb75c24ef23c99075",
+    "bytes": 9218269,
+    "pages": 88,
+    "checked": "2026-12-04"
+  }
+]

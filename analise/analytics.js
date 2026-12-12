@@ -120,7 +120,7 @@
   }
   function renderTrends(){$("trendGrid").innerHTML=selectedScopes().map(trendCard).join("")}
 
-  const pretty=value=>({"189":"189","491-family":"491 family","n/a":"Visa not separated",onshore:"Onshore",offshore:"Offshore",WASMOL1:"WASMOL Schedule 1",WASMOL2:"WASMOL Schedule 2",graduate_he:"Graduate · Higher Ed",graduate_vet:"Graduate · VET",WA:"WA resident",Overseas:"Overseas","Another Australian State or Territory":"Interstate",canberra_resident:"Canberra resident",overseas:"Overseas"})[value]||String(value||"Not stated").replaceAll("_"," ");
+  const pretty=value=>({"189":"189","491-family":"491 family","n/a":"Visa not separated",onshore:"Onshore",offshore:"Offshore",WASMOL1:"WASMOL Schedule 1",WASMOL2:"WASMOL Schedule 2",WASMOL3:"Defence · Schedule 3",graduate_he:"Graduate · Higher Ed",graduate_vet:"Graduate · VET",WA:"WA resident",Overseas:"Overseas","Another Australian State or Territory":"Interstate",canberra_resident:"Canberra resident",overseas:"Overseas"})[value]||String(value||"Not stated").replaceAll("_"," ");
   function storyItems(jurisdiction){
     const counts=new Map();
     const add=label=>counts.set(label,(counts.get(label)||0)+1);
@@ -165,9 +165,10 @@
     $("kSources").textContent=fmt(new Set(rows.map(row=>row.fonte_url).filter(Boolean)).size);
     $("topMeta").textContent=`${new Set(resultRows.map(identity)).size} occupations · ${resultRows.length} official score rows`;
     const coverage={FEDERAL:["live","Occupation scores + invitation totals"],ACT:["live","Matrix cut-offs by ANZSCO group"],WA:["live","Last invited EOI + aggregate totals"],SA:["off","Invitation counts by ANZSCO group"],NSW:["off","Skills lists + allocations"],VIC:["off","Priorities + allocations"],QLD:["off","Occupation lists + allocations"],TAS:["off","ROI and allocation totals"],NT:["off","Program context; no results table"]};
+    delete coverage.TAS; // Aggregate-only TAS evidence is outside this project's scope.
     const watch={
       FEDERAL:["189","Next date not stated","awaiting","Awaiting","https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/invitation-rounds","14 occupation rounds on file"],
-      WA:["190 · 491","By 30 Dec 2026","estimate","Watch estimate"],TAS:["190 · 491","Next date not stated","awaiting","Awaiting"],ACT:["190 · 491","Waiting for 2026–27 allocation","awaiting","Awaiting"],NSW:["190 · 491","Waiting for program-year settings","awaiting","Awaiting"],VIC:["190 · 491","2026–27 program not open","awaiting","Awaiting"],QLD:["190 · 491","Waiting for 2026–27 program / QSOL","awaiting","Awaiting"],SA:["190 · 491","Waiting for 2026–27 program","awaiting","Awaiting"],NT:["190 · 491","Next round not announced","awaiting","Awaiting"]
+      WA:["190 · 491","Next date not announced","awaiting","Latest round: 1 Dec 2026"],ACT:["190","14 Dec 2026","awaiting","Tentative official schedule"],NSW:["190 · 491","Waiting for program-year settings","awaiting","Awaiting"],VIC:["190 · 491","2026–27 program not open","awaiting","Awaiting"],QLD:["190 · 491","2026–27 program / QSOL published","awaiting","Round results not published"],SA:["190 · 491","Early 2027","awaiting","Official indicative timing"],NT:["190 · 491","Next round not announced","awaiting","Awaiting"]
     };
     $("coverageGrid").innerHTML=Object.entries(coverage).map(([key,value])=>{
       const activity=watch[key],history=activity[5]?` · ${activity[5]}`:"",content=`<div class="state-code">${key}<span class="dot"></span></div><p>${value[1]}</p><b>${value[0]==="live"?"Analytical data":"No score data"}</b><div class="state-watch"><span>Next activity</span><strong>${activity[1]}</strong><small>${activity[0]} · ${activity[3]}${history}</small></div>`;

@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+analise/.capture-profile/
+analise/*capture-profile*/
+analise/_timeline_check.png
+analise/social-captures/

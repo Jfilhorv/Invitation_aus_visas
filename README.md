@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <strong>8,955 normalized records · 491 occupational identities · 9 jurisdictions · 47 official source URLs · August 2020–October 2026 score history</strong>
+  <strong>Official government evidence · Home and Analytics updated 12 December 2026 · EOI snapshots through 24 November 2026</strong>
 </p>
 
 > [!IMPORTANT]
@@ -34,10 +34,21 @@
 
 ## Explore the project
 
+### December update and reading cautions
+
+- **WA:** [official December occupation PDF](https://migration.wa.gov.au/sites/default/files/2026-12/SNMP%20Invite%20Round%20-%20Last%20Invited%20By%20Occupation%20-%20Dec%202026.pdf), round **1 December 2026**: 134 published results for 95 occupations. The PDF does **not** separate 190 from 491 per occupation; stream and residence remain separate contexts, including Defence / Schedule 3. [Official SNMP totals](https://migration.wa.gov.au/our-services-support/state-nominated-migration-program): 2,070 for 190 and 400 for 491, not occupation-level counts.
+- **ACT:** [official rankings PDF](https://www.act.gov.au/__data/assets/pdf_file/0020/3140480/2026-27-Invitation-Round-Rankings.pdf), round **30 November 2026**; [round page](https://www.act.gov.au/migration/resources/canberra-matrix-invitation-round) totals 255 nomination invitations. Matrix scores are not federal points. The PDF defines N/A as submissions not considered, not zero.
+- **SA:** [December publication](https://migration.sa.gov.au/news/invitations-issued-december-2026), published **7 December 2026**: 635 for 190 and 102 for 491, by two-digit ANZSCO group. Publication date is not assumed to be an exact invitation-round date.
+- **EOI Pool:** archived official snapshots cover December 2024–November 2026, with effective final coverage through **24 November**. Submitted/Invited/Lodged/Hold/Closed are snapshot stocks, not a conversion funnel or monthly invitation flow. All time preserves monthly observations; it does not sum stocks. Suppressed `<20` cells are not estimated.
+- **Invitations issued:** separate actual-event evidence from [FA26-06-00473](https://www.homeaffairs.gov.au/foi/files/2026/fa-260600473-document-released.PDF) and [FA20-01-00560](https://www.homeaffairs.gov.au/foi/files/2020/fa-200100560-document-released.PDF). Source coverage is partial; unavailable occupation/visa/state combinations remain unknown, not zero. Simulations and planning tables are not counted as actual invitations.
+
+[Read the source notes and reconciliation](dados/validacao/2026-12-12/LEITURA-E-RESSALVAS.md). Original government responses, historical snapshots and SHA-256 provenance are retained separately from the small, lazy-loaded browser data files.
+
 | | |
 |---|---|
 | **[Open the dashboard](https://jfilhorv.github.io/Invitation_aus_visas/analise/)** | Filter by state, visa, year, ANZSCO hierarchy, skill level, metric and occupation |
 | **[Open the analytical explorer](https://jfilhorv.github.io/Invitation_aus_visas/analise/analytics.html)** | Scroll through recent evidence, jurisdiction coverage, published volume, ANZSCO concentration and WA-specific lenses |
+| **[Open the EOI Pool](https://jfilhorv.github.io/Invitation_aus_visas/analise/eoi.html)** | Separate official EOI snapshot explorer: occupation, visa, status, points and nominated state. Includes a separately sourced **Invitations issued** view; stocks and issued-event counts are never merged. |
 | **[Open the GitHub repository](https://github.com/Jfilhorv/Invitation_aus_visas)** | Browse the code, normalized data, archived evidence and update scripts |
 | **[Understand the metrics](#reading-the-headline-figures)** | Learn what each KPI measures — and what it does not measure |
 | **[See the analysis views](#analysis-views)** | Scores, invitations, occupations, states and documentation |
@@ -205,7 +216,7 @@ Only official Australian government sources ending in **`.gov.au`** are accepted
 | **ACT** | Invitation-round rankings and published totals | ANZSCO unit-group detail where published |
 | **WA** | Last-invited EOI criteria and state invitation totals | Yes, but 190/491 is not separated per occupation |
 | **SA** | Invitations-issued publications | ANZSCO sub-major groups and subclass totals |
-| **TAS** | ROI invitations, minimum ROI scores, queue and available places by subclass | No occupation-level result in the collected source; ROI points are a Tasmania-specific scale |
+| **TAS — outside Home scope** | Not included in the Home dataset or filters | ROI information is not an occupation-level invitation result; no artificial occupation rows or zero values are created |
 | **NSW, VIC, QLD, NT** | Program information and available official totals | No equivalent published occupation-result history found |
 
 Every collected record retains its official source URL. Source files are checked for a successful response, official final host and valid PDF or HTML content, and are fingerprinted with SHA-256.
@@ -278,8 +289,6 @@ These are the original government links from which the source material was colle
 | **WA** | [WA — October 2026 other-priority results](https://migration.wa.gov.au/sites/default/files/2026-10/Oct%202026%20-%20SNMP%20Invite%20Round%20-%20Last%20Invited%20By%20Occupation%20in%20other%20priority%20occupation.pdf) | PDF | Last invited EOI by other priority occupation |
 | **SA** | [SA — invitations-issued index](https://migration.sa.gov.au/news?category=invitations-issued) | HTML | Official index of all collected SA publications |
 | **SA** | [SA — December 2025](https://migration.sa.gov.au/news/invitations-issued-dec-2025) · [January 2026](https://migration.sa.gov.au/news/invitations-issued-jan-2026) · [February 2026](https://migration.sa.gov.au/news/invitations-issued-feb-2026) · [March 2026](https://migration.sa.gov.au/news/invitations-issued-march-2026) · [April 2026](https://migration.sa.gov.au/news/invitations-issued-april-2026) · [May 2026](https://migration.sa.gov.au/news/invitations-issued-may-2026) · [Late May 2026](https://migration.sa.gov.au/news/invitations-issued-late-may-2026) | HTML | Invitation totals by ANZSCO group and visa subclass |
-| **TAS** | [Tasmania — processing times and invitations issued](https://www.migration.tas.gov.au/news/processing_times_and_allocation_usage) | HTML | Current ROI invitation counts, Tasmania ROI scores, queue and available places |
-| **TAS** | [Tasmania — document library](https://www.migration.tas.gov.au/skilled_migration/document_library) | HTML | Program documentation context |
 | **NSW** | [NSW — Skilled Nominated visa subclass 190](https://www.nsw.gov.au/visas-and-migration/skilled-visas/skilled-nominated-visa-subclass-190) | HTML | Official process; confirms occupation results are not published there |
 | **VIC** | [Victoria — Registration of Interest](https://liveinmelbourne.vic.gov.au/migrate/skilled-migration-visas/registration-of-interest-for-victorian-state-visa-nomination) | HTML | Official process; no occupation-result table |
 | **QLD** | [Queensland — registering interest](https://www.migration.qld.gov.au/visa-options/skilled-visas/registering-your-interest-in-queenslands-migration-program) | HTML | Official process; no invitation-by-occupation results |
@@ -382,15 +391,12 @@ The repository retains the official HTML and PDF material used to make the analy
 </details>
 
 <details>
-<summary><strong>Other states and territories — 9 downloads</strong></summary>
+<summary><strong>Other states and territories — archived context</strong></summary>
 
 - [Download NSW subclass 190 page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/nsw/skilled-nominated-visa-subclass-190.html)
 - [Download NT government migration page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/nt/nt-gov-home.html)
 - [Download NT overseas-workers page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/nt/overseas-workers-and-your-business.html)
 - [Download Queensland registration-of-interest page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/qld/registering-your-interest.html)
-- [Download Tasmania document library](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/tas/document-library.html)
-- [Download Migration Tasmania home page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/tas/migration-tas-home.html)
-- [Download Tasmania processing and allocation page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/tas/processing-times-and-allocation-usage.html)
 - [Download Victoria registration-of-interest page](https://raw.githubusercontent.com/Jfilhorv/Invitation_aus_visas/master/dados/estados/vic/registration-of-interest.html)
 
 </details>

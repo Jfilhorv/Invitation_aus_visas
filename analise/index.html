@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./site-tokens.css" />
+  <link rel="stylesheet" href="./occupation-list.css?v=1" />
   <style>
     /* Page layout only — colours/type/density come from site-tokens.css */
     :root {
@@ -2182,6 +2183,7 @@
         <nav class="shortcut-nav" aria-label="Main navigation">
           <a class="shortcut-tile current" href="./index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10M9 20v-6h6v6"/></svg><span>Home</span></a>
           <a class="shortcut-tile" id="analyticsShortcut" href="./analytics.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19V3"/></svg><span>Analytics</span></a>
+          <a class="shortcut-tile" href="./eoi.html" aria-label="EOI Pool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h3v10M11 20V4h3v16M18 20V13h3v7"/></svg><span>EOI Pool</span></a>
           <a class="social-profile" href="https://www.linkedin.com/in/ejoseit/" target="_blank" rel="noopener noreferrer" aria-label="Open the project author's LinkedIn profile"><span class="social-layers" aria-hidden="true"><span></span><span></span><span></span><span></span><svg viewBox="0 0 24 24"><path d="M6.5 8.3H3.2V19h3.3V8.3ZM4.85 3A1.92 1.92 0 1 0 4.86 6.84 1.92 1.92 0 0 0 4.85 3ZM19.8 12.87c0-3.22-1.72-4.72-4.02-4.72a3.48 3.48 0 0 0-3.16 1.74V8.3H9.3V19h3.32v-5.3c0-1.4.27-2.76 2.01-2.76 1.72 0 1.74 1.61 1.74 2.85V19h3.32l.11-6.13Z"/></svg></span><span class="social-card" role="tooltip"><strong>Project author</strong><small>Open LinkedIn profile</small></span></a>
         </nav>
         <div class="theme-toggle" role="group" aria-label="Theme">
@@ -2327,7 +2329,7 @@
   </div>
 
   <script src="./anzsco-hierarchy.js?v=20260902"></script>
-  <script src="./data.js?v=20260906-wa-march-trades"></script>
+  <script src="./data.js?v=20261212"></script>
   <script>
     const SCORE = new Set(["pontos_minimos", "ultimo_eoi_pontos", "matrix_score"]);
     const COLORS = ["#00a691", "#e23084", "#2bc4ae", "#f05aa0", "#007f70", "#b51f69", "#67d9c8", "#f48abb"];
@@ -2488,7 +2490,7 @@
       const applicant = String(extra.applicant || extra.applicant_location || "").toLowerCase();
       const parts = [];
       if (extra.stream) parts.push(({
-        WASMOL1:"Schedule 1", WASMOL2:"Schedule 2",
+        WASMOL1:"Schedule 1", WASMOL2:"Schedule 2", WASMOL3:"Defence · Schedule 3",
         graduate_he:"Graduate · Higher Ed", graduate_vet:"Graduate · VET",
         published_stream:"Published stream"
       })[extra.stream] || extra.stream);
@@ -2959,13 +2961,18 @@
         const scores = o.scores;
         const dates = [...o.dates].sort();
         const sortedRows = [...o.rows].sort((a, b) => String(b.data_round).localeCompare(String(a.data_round)));
-        const latestRow = sortedRows.find((row) => num(row.valor) != null) || null;
+        const latestDate = sortedRows.find((row) => num(row.valor) != null)?.data_round;
+        // Latest is the lowest published threshold in the latest round, not
+        // whichever source row happens to be first. Keep contexts separate.
+        const latestRow = sortedRows.filter((row) => row.data_round === latestDate && num(row.valor) != null)
+          .sort((a,b) => num(a.valor) - num(b.valor))[0] || null;
         const previousRow = latestRow ? sortedRows.find((row) =>
           num(row.valor) != null &&
           String(row.data_round || "") < String(latestRow.data_round || "") &&
           row.jurisdicao === latestRow.jurisdicao &&
           row.visto === latestRow.visto &&
           row.metrica === latestRow.metrica
+          && roundContext(row) === roundContext(latestRow)
         ) || null : null;
         const latestValue = latestRow ? num(latestRow.valor) : null;
         const previousValue = previousRow ? num(previousRow.valor) : null;
@@ -3435,8 +3442,13 @@
 
       renderEstadoBar(occ);
       $("kMin").textContent = scores.length ? Math.min(...scores) : "—";
-      const lastRow = [...primaryDetailRows].sort((a, b) => String(b.data_round).localeCompare(String(a.data_round)))[0];
+      // Match the list: lowest published score in the latest matching round,
+      // not the first stream encountered in source-file order.
+      const lastRow = [...primaryDetailRows].filter((r) => num(r.valor) != null).sort((a, b) =>
+        String(b.data_round).localeCompare(String(a.data_round)) || num(a.valor) - num(b.valor)
+      )[0];
       $("kLast").textContent = lastRow ? lastRow.valor : "—";
+      $("kLast").title = "Lowest published score in the latest matching round; streams remain separate in the chart.";
       $("kLastDate").textContent = lastRow ? String(lastRow.data_round).slice(0, 7) : "—";
       $("kRounds").textContent = distinctRoundCount(primaryDetailRows);
 
@@ -3877,6 +3889,7 @@
       const streamLabel = (stream) => ({
         WASMOL1: "Schedule 1",
         WASMOL2: "Schedule 2",
+        WASMOL3: "Defence · Schedule 3",
         graduate_he: "Graduate · Higher Ed",
         graduate_vet: "Graduate · VET",
         published_stream: "Published stream",
@@ -3930,6 +3943,7 @@
         ["WA|WASMOL1", 0], ["WA|WASMOL2", 1],
         ["WA|graduate_he", 2], ["WA|graduate_vet", 3],
       ]);
+      const waColours = {"WA|WASMOL1":"#008577", "WA|WASMOL2":"#df287e", "WA|WASMOL3":"#6654c0", "WA|graduate_he":"#2879ba", "WA|graduate_vet":"#b77516"};
       const colorFor = new Map();
       const usedColourIndexes = new Set();
       colorKeys.forEach((key) => {
@@ -3951,7 +3965,7 @@
       const series = [...seriesMap.values()].map((item) => ({
         name: item.detailName,
         legendLabel: item.legendLabel,
-        color: colorFor.get(item.colorKey),
+        color: waColours[item.colorKey] || colorFor.get(item.colorKey),
         points: months.map((d) => (item.points.has(d) ? item.points.get(d) : null)),
       }));
 

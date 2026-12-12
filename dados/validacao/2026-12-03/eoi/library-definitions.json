@@ -1,0 +1,510 @@
+[
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "0c29923b-235c-4004-b521-7221506dff75",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=\"English Test Score\""
+        ],
+        "qFieldLabels": [
+          "English Test Score"
+        ],
+        "title": "English Test Score",
+        "coloring": {
+          "colorMapRef": "0c29923b-235c-4004-b521-7221506dff75",
+          "changeHash": "0.9213915872014913"
+        }
+      },
+      "qMetaDef": {
+        "title": "English Test Score",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "27aa13ad-c785-49b1-bd97-20228beaa495",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=\"Comm Language Qual\""
+        ],
+        "qFieldLabels": [
+          "Community Language Qual"
+        ],
+        "title": "Community Language Qual",
+        "coloring": {
+          "colorMapRef": "27aa13ad-c785-49b1-bd97-20228beaa495",
+          "changeHash": "0.38572184108155194"
+        }
+      },
+      "qMetaDef": {
+        "title": "Community Language Qual",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "73dc9767-3395-4be9-97e4-46bfe1578f67",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=\"Regional Study\""
+        ],
+        "qFieldLabels": [
+          "Regional Study"
+        ],
+        "title": "Regional Study",
+        "coloring": {
+          "colorMapRef": "73dc9767-3395-4be9-97e4-46bfe1578f67",
+          "changeHash": "0.1664341363531765"
+        }
+      },
+      "qMetaDef": {
+        "title": "Regional Study",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "DTebhq",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=[PartnerSkills Score]"
+        ],
+        "qFieldLabels": [
+          "Partner Skills Score"
+        ],
+        "title": "Partner Skills Score",
+        "coloring": {
+          "changeHash": "0.6706473051652153",
+          "colorMapRef": "DTebhq"
+        }
+      },
+      "qMetaDef": {
+        "title": "Partner Skills Score",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "EKEsNRB",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=[Nominated State]"
+        ],
+        "qFieldLabels": [
+          "Nominated State"
+        ],
+        "title": "Nominated State",
+        "coloring": {
+          "changeHash": "0.07439247228230172",
+          "colorMapRef": "EKEsNRB"
+        }
+      },
+      "qMetaDef": {
+        "title": "Nominated State",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "JwurTw",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=[Specialist Education]"
+        ],
+        "qFieldLabels": [
+          "Specialist Education"
+        ],
+        "title": "Specialist Education",
+        "coloring": {
+          "changeHash": "0.6947414012188546",
+          "colorMapRef": "JwurTw"
+        }
+      },
+      "qMetaDef": {
+        "title": "Specialist Education",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "PWKmjCA",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=[EOI Status]"
+        ],
+        "qFieldLabels": [
+          "EOI Status"
+        ],
+        "title": "EOI Status",
+        "coloring": {
+          "changeHash": "0.8045357385195462"
+        }
+      },
+      "qMetaDef": {
+        "title": "EOI Status",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "byrn",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=[Australian Study Flag]"
+        ],
+        "qFieldLabels": [
+          "Australian Study"
+        ],
+        "title": "Australian Study",
+        "coloring": {
+          "changeHash": "0.40754106405455403"
+        }
+      },
+      "qMetaDef": {
+        "title": "Australian Study",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "eEDpb",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=Occupation"
+        ],
+        "qFieldLabels": [
+          "Occupation"
+        ],
+        "title": "Occupation",
+        "coloring": {
+          "changeHash": "0.7139020859623479",
+          "colorMapRef": "eEDpb"
+        }
+      },
+      "qMetaDef": {
+        "title": "Occupation",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "hjjpxgT",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=if(vShowDayOrMonth ='M',Date([Month Submitted],'MM/YYYY'),Date(%SubmittedOn))"
+        ],
+        "qFieldLabels": [
+          "Month Submitted"
+        ],
+        "title": "Month Submitted",
+        "coloring": {
+          "changeHash": "0.4913486009037582",
+          "colorMapRef": "hjjpxgT"
+        }
+      },
+      "qMetaDef": {
+        "title": "Month Submitted",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "jGtkKpp",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=Date([As At Month],'MM/YYYY')"
+        ],
+        "qFieldLabels": [
+          "As At Month"
+        ],
+        "title": "As At Month",
+        "coloring": {
+          "changeHash": "0.23591199114487926",
+          "colorMapRef": "jGtkKpp"
+        }
+      },
+      "qMetaDef": {
+        "title": "As At Month",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "mwWJMwm",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=Score"
+        ],
+        "qFieldLabels": [
+          "Points"
+        ],
+        "title": "Points",
+        "coloring": {
+          "changeHash": "0.22191370807092103",
+          "colorMapRef": "mwWJMwm"
+        }
+      },
+      "qMetaDef": {
+        "title": "Points",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "nkUZvC",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=[Occupation Group]"
+        ],
+        "qFieldLabels": [
+          "Occupation Group"
+        ],
+        "title": "Occupation Group",
+        "coloring": {
+          "changeHash": "0.09238510122760757",
+          "colorMapRef": "nkUZvC"
+        }
+      },
+      "qMetaDef": {
+        "title": "Occupation Group",
+        "description": "combines Occupation Group ID and Description",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "pueJCb",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=\"Visa Type\""
+        ],
+        "qFieldLabels": [
+          "Visa Type"
+        ],
+        "title": "Visa Type",
+        "coloring": {
+          "changeHash": "0.8197548732278095",
+          "colorMapRef": "pueJCb"
+        }
+      },
+      "qMetaDef": {
+        "title": "Visa Type",
+        "description": "combines Visa Type ID & Description",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "rRufn",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=\"Relationship Status\"\r\n"
+        ],
+        "qFieldLabels": [
+          "Relationship Status"
+        ],
+        "title": "Relationship Status",
+        "coloring": {
+          "changeHash": "0.11238825358332072",
+          "colorMapRef": "rRufn"
+        }
+      },
+      "qMetaDef": {
+        "title": "Relationship Status",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "sEAEPB",
+        "qType": "dimension"
+      },
+      "qDim": {
+        "qGrouping": "N",
+        "qFieldDefs": [
+          "=\"Professional Year\""
+        ],
+        "qFieldLabels": [
+          "Professional Year"
+        ],
+        "title": "Professional Year",
+        "coloring": {
+          "changeHash": "0.7566874941306194",
+          "colorMapRef": "sEAEPB"
+        }
+      },
+      "qMetaDef": {
+        "title": "Professional Year",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "HhsEqyS",
+        "qType": "measure"
+      },
+      "qMeasure": {
+        "qLabel": "Submitted EOI",
+        "qDef": "Count({$<[EOI Status]={'SUBMITTED'}>}%EOIID)",
+        "qGrouping": "N",
+        "qExpressions": [],
+        "qActiveExpression": 0,
+        "qNumFormat": {
+          "qType": "U",
+          "qnDec": 10,
+          "qUseThou": 0
+        },
+        "coloring": {}
+      },
+      "qMetaDef": {
+        "title": "Submitted EOI",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "cab884b7-bf50-450f-9dd3-9e790051a719",
+        "qType": "measure"
+      },
+      "qMeasure": {
+        "qLabel": "Count EOIs (No Mask)",
+        "qDef": "COUNT(DISTINCT %EOIID)",
+        "qGrouping": "N",
+        "qExpressions": [],
+        "qActiveExpression": 0,
+        "qNumFormat": {
+          "qType": "U",
+          "qnDec": 10,
+          "qUseThou": 0
+        },
+        "coloring": {}
+      },
+      "qMetaDef": {
+        "title": "Count EOIs (No Mask)",
+        "description": "",
+        "tags": []
+      }
+    }
+  },
+  {
+    "qProp": {
+      "qInfo": {
+        "qId": "fPpzEmW",
+        "qType": "measure"
+      },
+      "qMeasure": {
+        "qLabel": "Count EOIs",
+        "qDef": "IF((COUNT(DISTINCT %EOIID) < vMinCountMask)\r\nAND (COUNT(DISTINCT %EOIID)>0),'<'&'$(vMinCountMask)',\nCOUNT(DISTINCT %EOIID))",
+        "qGrouping": "N",
+        "qExpressions": [],
+        "qActiveExpression": 0,
+        "qNumFormat": {
+          "qType": "U",
+          "qnDec": 10,
+          "qUseThou": 0
+        },
+        "coloring": {}
+      },
+      "qMetaDef": {
+        "title": "Count EOIs",
+        "description": "",
+        "tags": []
+      }
+    }
+  }
+]

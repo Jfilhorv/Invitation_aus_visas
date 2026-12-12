@@ -1077,7 +1077,9 @@ def parse_act_pdf(manifesto: dict, rel: str, include_summary: bool = False) -> l
     if include_summary:
         # The official round page publishes aggregate invitations by pathway.
         # Sum the mutually exclusive pathway counts, keeping them separate from scores.
-        summary_rel = "dados/estados/act/canberra-matrix-invitation-round.html"
+        snapshot = re.search(r"-before-(\d{4}-\d{2}-\d{2})", rel)
+        suffix = f"-before-{snapshot.group(1)}" if snapshot else ""
+        summary_rel = f"dados/estados/act/canberra-matrix-invitation-round{suffix}.html"
         summary_meta = source_meta(manifesto, summary_rel)
         summary_text = norm(soup_file(ROOT / summary_rel).get_text(" ", strip=True))
         section = summary_text.split("2025-2026 Allocation", 1)[0]
@@ -1120,6 +1122,8 @@ def parse_wa_pdf(manifesto: dict) -> list[dict]:
         ("dados/estados/wa/Last invited expression of interest - Priority trade occupations - May 2026.pdf", "2026-05-20", "priority=trades"),
         ("dados/estados/wa/Oct 2026 BC - SNMP Invite Round - Last Invited By Occupation Trade Occupations.pdf", "2026-10-14", "priority=trades"),
         ("dados/estados/wa/Oct 2026 - SNMP Invite Round - Last Invited By Occupation Other Priority Occupations.pdf", "2026-10-14", "priority=other"),
+        ("dados/estados/wa/SNMP November 2026.pdf", "2026-11-23", "priority=published_round"),
+        ("dados/estados/wa/SNMP December 2026.pdf", "2026-12-01", "priority=published_round"),
     ]
     # This PDF's text layer emits its Schedule 2 table before the Schedule 2
     # heading. Keep the historical Schedule 1 fallback for every other source.
@@ -1129,6 +1133,7 @@ def parse_wa_pdf(manifesto: dict) -> list[dict]:
     markers = [
         (r"General stream\s*[-–—]\s*WASMOL Schedule 1", "WASMOL1"),
         (r"General stream\s*[-–—]\s*WASMOL Schedule 2", "WASMOL2"),
+        (r"Defence stream\s*[-–—]\s*WASMOL Schedule 3", "WASMOL3"),
         (r"Graduate stream\s*[-–—]\s*Higher Education", "graduate_he"),
         (r"Graduate stream\s*[-–—]\s*Vocational Education and Training", "graduate_vet"),
     ]
@@ -1137,7 +1142,7 @@ def parse_wa_pdf(manifesto: dict) -> list[dict]:
         # Two rows in the official October 2026 PDF omit the closing parenthesis
         # after ANZSCO 241213 in the PDF text layer. Accept that documented
         # source defect without weakening the six-digit code requirement.
-        r"([A-Za-z][A-Za-z0-9 &'()/.,\-]+?)\s*\((\d{6})\)?\s+"
+        r"([A-Za-z][A-Za-z0-9 &'()/.,\-]+?)\s*\(\s*(\d{6})\)?\s+"
         r"(WA|Western Australia|Overseas|Another Australian State or Territory)\s+"
         r"(\d{2,3})\s+(\d{1,2}/\d{1,2}/20\d{2})",
         re.I,
@@ -1146,7 +1151,7 @@ def parse_wa_pdf(manifesto: dict) -> list[dict]:
     for rel, round_date, priority in sources:
         meta = source_meta(manifesto, rel)
         reader = PdfReader(str(ROOT / rel))
-        blob = "\n".join(page.extract_text() or "" for page in reader.pages)
+        blob = "\n".join((page.extract_text(extraction_mode="layout") if rel.endswith(("SNMP November 2026.pdf", "SNMP December 2026.pdf")) else page.extract_text()) or "" for page in reader.pages)
         flat = re.sub(r"\s+", " ", blob)
         spans = []
         for pat, name in markers:
@@ -1199,6 +1204,8 @@ def parse_wa_pdf(manifesto: dict) -> list[dict]:
 
 def wa_stream_from_label(label: str) -> str:
     t = norm(label).lower()
+    if "schedule 3" in t:
+        return "WASMOL3"
     if "schedule 1" in t or "wasmol schedule 1" in t:
         return "WASMOL1"
     if "schedule 2" in t or "wasmol schedule 2" in t:
@@ -1377,6 +1384,10 @@ def parse_wa_html(manifesto: dict) -> list[dict]:
                         continue
                     if py == "2026-27" and month_iso == "2026-10":
                         month_iso = current_round_date
+                    if py == "2026-27" and month_iso == "2026-11":
+                        month_iso = "2026-11-23"
+                    if py == "2026-27" and month_iso == "2026-12":
+                        month_iso = "2026-12-01"
                     out.append(
                         row(
                             nivel="estadual",
@@ -1538,14 +1549,7 @@ def audit_all_freshness(rows: list[dict], manifesto: dict) -> None:
         err(f"SA FRESHNESS: resultado oficial ligado no indice ainda nao arquivado: {url}")
     log(f"SA freshness: {len(sa_links)} publicacao(oes) de resultados no indice conferida(s)")
 
-    # Tasmania: the overwritten current page must match the extracted ROI round.
-    tas_text = soup_file(ROOT / "dados/estados/tas/processing-times-and-allocation-usage.html").get_text(" ", strip=True)
-    tas_match = re.search(r"ROIs invited to apply for nomination on\s+(\d{1,2}/\d{1,2}/\d{4})", tas_text, re.I)
-    tas_page_date = parse_numeric_date(tas_match.group(1)) if tas_match else ""
-    tas_data_date = latest_metric_date(rows, "TAS", {"convites_emitidos", "roi_score_minimo"})
-    log(f"TAS freshness: pagina={tas_page_date or 'ausente'}; dataset={tas_data_date or 'ausente'}")
-    if not tas_page_date or tas_page_date != tas_data_date:
-        err(f"TAS FRESHNESS: pagina={tas_page_date or 'ausente'}; dataset={tas_data_date or 'ausente'}")
+    log("TAS: excluida do dataset por decisao de escopo; fontes federais originais preservadas.")
 
     # These jurisdictions publish program/eligibility pages, not result tables.
     for jurisdiction, rel in [
@@ -1565,6 +1569,7 @@ def audit_all_freshness(rows: list[dict], manifesto: dict) -> None:
 # ---------------------------------------------------------------------------
 
 SA_FILES = [
+    ("dados/estados/sa/invitations-issued-december-2026.html", "2026-12-07"),
     ("dados/estados/sa/invitations-issued-late-may-2026.html", "2026-05-21"),
     ("dados/estados/sa/invitations-issued-may-2026.html", "2026-05"),
     ("dados/estados/sa/invitations-issued-april-2026.html", "2026-04"),
@@ -1713,9 +1718,9 @@ GAP_PAGES = [
 ]
 
 
-def parse_gaps_and_tas(manifesto: dict) -> list[dict]:
+def parse_gaps_and_tas(manifesto: dict, tas_rel: str = "dados/estados/tas/processing-times-and-allocation-usage.html", include_gaps: bool = True) -> list[dict]:
     out = []
-    for juris, rel, visto, published_ok, _ in GAP_PAGES:
+    for juris, rel, visto, published_ok, _ in (GAP_PAGES if include_gaps else []):
         meta = source_meta(manifesto, rel)
         out.append(
             row(
@@ -1734,54 +1739,6 @@ def parse_gaps_and_tas(manifesto: dict) -> list[dict]:
         )
         log(f"{juris}: 1 linha publicacao=NOT_PUBLISHED")
 
-    # TAS publishes aggregate ROI invitation results and its own ROI point scale,
-    # but no invitation-by-occupation table. Keep that distinction explicit.
-    rel = "dados/estados/tas/processing-times-and-allocation-usage.html"
-    meta = source_meta(manifesto, rel)
-    out.append(
-        row(
-            nivel="estadual",
-            jurisdicao="TAS",
-            visto="n/a",
-            data_round="2026-10-29",
-            ocupacao="",
-            anzsco="",
-            metrica="publicacao",
-            valor="NOT_PUBLISHED",
-            unidade_extra="invitation_by_occupation=not_published",
-            **_meta_kw(meta),
-        )
-    )
-    soup = soup_file(ROOT / rel)
-    text = soup.get_text(" ", strip=True)
-    date_match = re.search(r"ROIs invited to apply for nomination on\s+(\d{1,2}/\d{1,2}/\d{4})", text, re.I)
-    round_date = parse_numeric_date(date_match.group(1)) if date_match else ""
-    if not round_date:
-        err("TAS FRESHNESS: data da rodada de ROI nao encontrada na pagina oficial")
-    sections = [
-        ("convites_emitidos", r"ROIs invited.*?(?=The lowest scores invited:)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+invitations", "roi_invitation=true"),
-        ("roi_score_minimo", r"The lowest scores invited:.*?(?=Number of ROIs on hand)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+points", "tas_roi_scale=true"),
-        ("rois_em_estoque", r"Number of ROIs on hand.*?(?=Nomination places available)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+ROIs", "status=submitted_after_round"),
-        ("vagas_nomeacao_disponiveis", r"Nomination places available:.*?(?=Nomination applications lodged)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+places", "allocation_balance=true"),
-        ("aplicacoes_nomeacao_pendentes", r"Nomination applications lodged.*?(?=Invitations issued but application)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+applications", "status=lodged_not_decided"),
-        ("convites_sem_aplicacao", r"Invitations issued but application.*?(?=Oldest nomination application)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+invitations", "status=invited_not_lodged"),
-        ("roi_score_media_movel_6_semanas", r"Six-week rolling average invitation point score:.*?(?=Upon review)", r"Subclass\s+(190|491)\s*-\s*(\d+)\s+points", "tas_roi_scale=true;window=6_weeks"),
-    ]
-    added = 0
-    for metric, section_pattern, value_pattern, extra in sections:
-        section = re.search(section_pattern, text, re.I | re.S)
-        if not section:
-            err(f"TAS: secao oficial ausente para {metric}")
-            continue
-        for visto, value in re.findall(value_pattern, section.group(0), re.I):
-            out.append(row(
-                nivel="estadual", jurisdicao="TAS", visto=visto,
-                data_round=round_date, ocupacao="agregado", anzsco="",
-                metrica=metric, valor=value, unidade_extra=extra,
-                **_meta_kw(meta),
-            ))
-            added += 1
-    log(f"TAS: {added} metricas agregadas da rodada ROI {round_date or 'sem data'}; ocupacao=NOT_PUBLISHED")
     return out
 
 
@@ -1859,10 +1816,10 @@ def write_log(n_by_j: dict, n_total: int) -> None:
     lines.append("")
     lines.append("- Federal: JSON oculto `#ctl00_PlaceHolderMain_PageSchemaHiddenField_Input` em invitation-rounds e previous-rounds.")
     lines.append("- ACT: PDFs 2025-26 e 2026-27 Invitation round rankings (scores de matrix por unit group ANZSCO).")
-    lines.append("- WA: PDFs oficiais de last-invited por ocupacao ate outubro de 2026; subclass 190/491 permanece `n/a` quando o PDF nao a identifica. Totais SNMP continuam em metricas separadas.")
+    lines.append("- WA: PDFs oficiais de last-invited por ocupacao ate dezembro de 2026; subclass 190/491 permanece `n/a` quando o PDF nao a identifica. Totais SNMP continuam em metricas separadas; Defence / Schedule 3 nao e agregado aos demais streams.")
     lines.append("- SA: HTML invitations-issued por mes (contagens por sub-major group 190/491). Colunas year-to-date nao foram repetidas.")
     lines.append("- NSW/VIC/QLD/NT: `metrica=publicacao`, `valor=NOT_PUBLISHED` (pagina oficial existe, sem resultados por ocupacao).")
-    lines.append("- TAS: convites e scores ROI agregados sao preservados em metricas proprias; resultados por ocupacao continuam NOT_PUBLISHED.")
+    lines.append("- TAS: removida do escopo a pedido do usuario; nenhum registro TAS no dataset.")
     lines.append("- Celulas vazias / '-' foram omitidas; `N/A` e `Not invited` gravados como `N/A`.")
     (OUT_DIR / "extracao-log.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -1873,11 +1830,14 @@ def main() -> None:
     rows.extend(parse_federal(manifesto))
     rows.extend(parse_federal_state_totals(manifesto))
     rows.extend(parse_act_pdf(manifesto, "dados/estados/act/2025-26-Invitation-round-rankings.pdf"))
-    rows.extend(parse_act_pdf(manifesto, "dados/estados/act/2026-27-Invitation-round-rankings.pdf", include_summary=True))
+    rows.extend(parse_act_pdf(manifesto, "dados/estados/act/2026-27-Invitation-round-rankings-before-2026-12-03.pdf", include_summary=True))
+    rows.extend(r for r in parse_act_pdf(manifesto, "dados/estados/act/2026-27-Invitation-round-rankings-before-2026-12-12.pdf", include_summary=True) if r["data_round"] > "2026-10-12")
+    rows.extend(r for r in parse_act_pdf(manifesto, "dados/estados/act/2026-27-Invitation-round-rankings.pdf", include_summary=True) if r["data_round"] > "2026-11-12")
     rows.extend(parse_wa_pdf(manifesto))
     rows.extend(parse_wa_html(manifesto))
     rows.extend(parse_sa(manifesto))
     rows.extend(parse_gaps_and_tas(manifesto))
+    rows = [r for r in rows if r["jurisdicao"] != "TAS"]
 
     audit_wa_freshness(rows, manifesto)
     audit_all_freshness(rows, manifesto)
